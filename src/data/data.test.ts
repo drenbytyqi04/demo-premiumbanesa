@@ -69,8 +69,9 @@ describe('site.json', () => {
 
   it('does not present unconfirmed facts', () => {
     const site = parseSite(raw)
-    // these stay null until the investor confirms them (UI shows "Të dhënat së shpejti")
-    expect(site.facts).toEqual({ delivery: null, parking: null, courtyardArea: null })
+    // parking is confirmed by the project's technical description (104 places);
+    // the rest stay null until the investor confirms them (UI shows "Të dhënat së shpejti")
+    expect(site.facts).toEqual({ delivery: null, parking: 104, courtyardArea: null })
     expect(site.contact.phone).toBeNull()
     expect(site.location.address).toBeNull()
   })

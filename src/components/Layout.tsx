@@ -159,7 +159,7 @@ export default function Layout() {
             </div>
           </div>
           <p className="pt-8 text-sm text-navy-400">
-            © {year} {complex.name}. Faqe demonstruese: çmimet, statuset, planet dhe pamjet 360° janë ilustruese. Panoramat 360°: Poly Haven (CC0).
+            © {year} {complex.name}. Faqe demonstruese: çmimet, statuset dhe pamjet 360° janë ilustruese. Panoramat 360°: Poly Haven (CC0).
           </p>
         </div>
       </footer>

@@ -17,7 +17,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k1-A.webp"
   },
   {
     "id": "A-101B",
@@ -54,7 +54,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k1-B.webp"
   },
   {
     "id": "A-102A",
@@ -91,7 +91,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k1-C.webp"
   },
   {
     "id": "A-102B",
@@ -128,7 +128,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k1-D.webp"
   },
   {
     "id": "A-103A",
@@ -165,7 +165,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k1-E.webp"
   },
   {
     "id": "A-103B",
@@ -185,7 +185,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k1-F.webp"
   },
   {
     "id": "A-104",
@@ -205,7 +205,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k1-G.webp"
   },
   {
     "id": "A-201A",
@@ -225,7 +225,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-A.webp"
   },
   {
     "id": "A-201B",
@@ -262,7 +262,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-B.webp"
   },
   {
     "id": "A-202A",
@@ -299,7 +299,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-C.webp"
   },
   {
     "id": "A-202B",
@@ -336,7 +336,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-D.webp"
   },
   {
     "id": "A-203A",
@@ -373,7 +373,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-E.webp"
   },
   {
     "id": "A-203B",
@@ -393,7 +393,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-F.webp"
   },
   {
     "id": "A-204",
@@ -413,7 +413,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-G.webp"
   },
   {
     "id": "A-301A",
@@ -433,7 +433,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-A.webp"
   },
   {
     "id": "A-301B",
@@ -470,7 +470,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-B.webp"
   },
   {
     "id": "A-302A",
@@ -507,7 +507,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-C.webp"
   },
   {
     "id": "A-302B",
@@ -544,7 +544,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-D.webp"
   },
   {
     "id": "A-303A",
@@ -581,7 +581,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-E.webp"
   },
   {
     "id": "A-303B",
@@ -601,7 +601,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-F.webp"
   },
   {
     "id": "A-304",
@@ -621,7 +621,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-G.webp"
   },
   {
     "id": "A-401A",
@@ -641,7 +641,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-A.webp"
   },
   {
     "id": "A-401B",
@@ -678,7 +678,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-B.webp"
   },
   {
     "id": "A-402A",
@@ -715,7 +715,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-C.webp"
   },
   {
     "id": "A-402B",
@@ -752,7 +752,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-D.webp"
   },
   {
     "id": "A-403A",
@@ -789,7 +789,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-E.webp"
   },
   {
     "id": "A-403B",
@@ -809,7 +809,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-F.webp"
   },
   {
     "id": "A-404",
@@ -829,7 +829,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-G.webp"
   },
   {
     "id": "A-501A",
@@ -849,7 +849,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-A.webp"
   },
   {
     "id": "A-501B",
@@ -886,7 +886,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-B.webp"
   },
   {
     "id": "A-502A",
@@ -923,7 +923,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-C.webp"
   },
   {
     "id": "A-502B",
@@ -960,7 +960,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-D.webp"
   },
   {
     "id": "A-503A",
@@ -997,7 +997,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-E.webp"
   },
   {
     "id": "A-503B",
@@ -1017,7 +1017,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-F.webp"
   },
   {
     "id": "A-504",
@@ -1037,7 +1037,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-G.webp"
   },
   {
     "id": "A-601A",
@@ -1057,7 +1057,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-A.webp"
   },
   {
     "id": "A-601B",
@@ -1094,7 +1094,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-B.webp"
   },
   {
     "id": "A-602A",
@@ -1131,7 +1131,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-C.webp"
   },
   {
     "id": "A-602B",
@@ -1168,7 +1168,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-D.webp"
   },
   {
     "id": "A-603A",
@@ -1205,7 +1205,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-E.webp"
   },
   {
     "id": "A-603B",
@@ -1225,7 +1225,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-F.webp"
   },
   {
     "id": "A-604",
@@ -1245,7 +1245,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-G.webp"
   },
   {
     "id": "A-701A",
@@ -1265,7 +1265,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-A.webp"
   },
   {
     "id": "A-701B",
@@ -1302,7 +1302,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-B.webp"
   },
   {
     "id": "A-702A",
@@ -1339,7 +1339,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-C.webp"
   },
   {
     "id": "A-702B",
@@ -1376,7 +1376,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-D.webp"
   },
   {
     "id": "A-703A",
@@ -1413,7 +1413,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-E.webp"
   },
   {
     "id": "A-703B",
@@ -1433,7 +1433,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-F.webp"
   },
   {
     "id": "A-704",
@@ -1453,7 +1453,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-G.webp"
   },
   {
     "id": "A-801A",
@@ -1473,7 +1473,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-A.webp"
   },
   {
     "id": "A-801B",
@@ -1510,7 +1510,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-B.webp"
   },
   {
     "id": "A-802A",
@@ -1547,7 +1547,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-C.webp"
   },
   {
     "id": "A-802B",
@@ -1584,7 +1584,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-D.webp"
   },
   {
     "id": "A-803A",
@@ -1621,7 +1621,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-E.webp"
   },
   {
     "id": "A-803B",
@@ -1641,7 +1641,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-F.webp"
   },
   {
     "id": "A-804",
@@ -1661,7 +1661,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-G.webp"
   },
   {
     "id": "A-901A",
@@ -1681,7 +1681,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-A.webp"
   },
   {
     "id": "A-901B",
@@ -1718,7 +1718,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-B.webp"
   },
   {
     "id": "A-902A",
@@ -1755,7 +1755,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-C.webp"
   },
   {
     "id": "A-902B",
@@ -1792,7 +1792,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-D.webp"
   },
   {
     "id": "A-903A",
@@ -1829,7 +1829,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-E.webp"
   },
   {
     "id": "A-903B",
@@ -1849,7 +1849,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-F.webp"
   },
   {
     "id": "A-904",
@@ -1869,7 +1869,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-G.webp"
   },
   {
     "id": "A-1001A",
@@ -1889,7 +1889,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k10-A.webp"
   },
   {
     "id": "A-1001B",
@@ -1926,7 +1926,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-B.webp"
   },
   {
     "id": "A-1002A",
@@ -1963,7 +1963,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-C.webp"
   },
   {
     "id": "A-1002B",
@@ -2000,7 +2000,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-D.webp"
   },
   {
     "id": "A-1003A",
@@ -2037,7 +2037,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-E.webp"
   },
   {
     "id": "A-1003B",
@@ -2057,7 +2057,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-F.webp"
   },
   {
     "id": "A-1004",
@@ -2077,7 +2077,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L1-k2-G.webp"
   },
   {
     "id": "B-101",
@@ -2114,7 +2114,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/planet/L2-k1-A.webp"
   },
   {
     "id": "B-102A",
@@ -2134,7 +2134,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-B.webp"
   },
   {
     "id": "B-102B",
@@ -2153,7 +2153,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-C.webp"
   },
   {
     "id": "B-103",
@@ -2173,7 +2173,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-D.webp"
   },
   {
     "id": "B-104A",
@@ -2193,7 +2193,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/planet/L2-k1-E.webp"
   },
   {
     "id": "B-104B",
@@ -2213,7 +2213,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-F.webp"
   },
   {
     "id": "B-105",
@@ -2233,7 +2233,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-G.webp"
   },
   {
     "id": "B-106",
@@ -2252,7 +2252,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-H.webp"
   },
   {
     "id": "B-201",
@@ -2289,7 +2289,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/planet/L2-k2-A.webp"
   },
   {
     "id": "B-202A",
@@ -2309,7 +2309,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-B.webp"
   },
   {
     "id": "B-202B",
@@ -2328,7 +2328,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-C.webp"
   },
   {
     "id": "B-203",
@@ -2348,7 +2348,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-D.webp"
   },
   {
     "id": "B-204A",
@@ -2368,7 +2368,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/planet/L2-k1-E.webp"
   },
   {
     "id": "B-204B",
@@ -2388,7 +2388,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-F.webp"
   },
   {
     "id": "B-205",
@@ -2408,7 +2408,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-G.webp"
   },
   {
     "id": "B-206",
@@ -2427,7 +2427,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-H.webp"
   },
   {
     "id": "B-301",
@@ -2464,7 +2464,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/planet/L2-k2-A.webp"
   },
   {
     "id": "B-302A",
@@ -2484,7 +2484,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-B.webp"
   },
   {
     "id": "B-302B",
@@ -2503,7 +2503,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-C.webp"
   },
   {
     "id": "B-303",
@@ -2523,7 +2523,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-D.webp"
   },
   {
     "id": "B-304A",
@@ -2543,7 +2543,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/planet/L2-k1-E.webp"
   },
   {
     "id": "B-304B",
@@ -2563,7 +2563,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-F.webp"
   },
   {
     "id": "B-305A",
@@ -2583,7 +2583,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-G.webp"
   },
   {
     "id": "B-305B",
@@ -2602,7 +2602,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-H.webp"
   },
   {
     "id": "B-401",
@@ -2639,7 +2639,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/planet/L2-k2-A.webp"
   },
   {
     "id": "B-402A",
@@ -2659,7 +2659,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-B.webp"
   },
   {
     "id": "B-402B",
@@ -2678,7 +2678,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-C.webp"
   },
   {
     "id": "B-403",
@@ -2698,7 +2698,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-D.webp"
   },
   {
     "id": "B-404A",
@@ -2718,7 +2718,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/planet/L2-k1-E.webp"
   },
   {
     "id": "B-404B",
@@ -2738,7 +2738,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-F.webp"
   },
   {
     "id": "B-405A",
@@ -2758,7 +2758,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-G.webp"
   },
   {
     "id": "B-405B",
@@ -2777,7 +2777,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-H.webp"
   },
   {
     "id": "B-501",
@@ -2814,7 +2814,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/planet/L2-k2-A.webp"
   },
   {
     "id": "B-502A",
@@ -2834,7 +2834,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-B.webp"
   },
   {
     "id": "B-502B",
@@ -2853,7 +2853,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-C.webp"
   },
   {
     "id": "B-503",
@@ -2873,7 +2873,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-D.webp"
   },
   {
     "id": "B-504A",
@@ -2893,7 +2893,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/planet/L2-k1-E.webp"
   },
   {
     "id": "B-504B",
@@ -2913,7 +2913,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-F.webp"
   },
   {
     "id": "B-505A",
@@ -2933,7 +2933,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-G.webp"
   },
   {
     "id": "B-505B",
@@ -2952,7 +2952,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-H.webp"
   },
   {
     "id": "B-601",
@@ -2989,7 +2989,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/planet/L2-k2-A.webp"
   },
   {
     "id": "B-602A",
@@ -3009,7 +3009,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-B.webp"
   },
   {
     "id": "B-602B",
@@ -3028,7 +3028,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-C.webp"
   },
   {
     "id": "B-603",
@@ -3048,7 +3048,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-D.webp"
   },
   {
     "id": "B-604A",
@@ -3068,7 +3068,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/planet/L2-k1-E.webp"
   },
   {
     "id": "B-604B",
@@ -3088,7 +3088,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-F.webp"
   },
   {
     "id": "B-605A",
@@ -3108,7 +3108,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-G.webp"
   },
   {
     "id": "B-605B",
@@ -3127,7 +3127,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-H.webp"
   },
   {
     "id": "B-701",
@@ -3164,7 +3164,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/planet/L2-k2-A.webp"
   },
   {
     "id": "B-702A",
@@ -3184,7 +3184,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-B.webp"
   },
   {
     "id": "B-702B",
@@ -3203,7 +3203,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-C.webp"
   },
   {
     "id": "B-703",
@@ -3223,7 +3223,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-D.webp"
   },
   {
     "id": "B-704A",
@@ -3243,7 +3243,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/planet/L2-k1-E.webp"
   },
   {
     "id": "B-704B",
@@ -3263,7 +3263,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-F.webp"
   },
   {
     "id": "B-705A",
@@ -3283,7 +3283,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-G.webp"
   },
   {
     "id": "B-705B",
@@ -3302,7 +3302,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-H.webp"
   },
   {
     "id": "B-801",
@@ -3339,7 +3339,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/planet/L2-k2-A.webp"
   },
   {
     "id": "B-802A",
@@ -3359,7 +3359,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-B.webp"
   },
   {
     "id": "B-802B",
@@ -3378,7 +3378,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-C.webp"
   },
   {
     "id": "B-803",
@@ -3398,7 +3398,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-D.webp"
   },
   {
     "id": "B-804A",
@@ -3418,7 +3418,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/planet/L2-k1-E.webp"
   },
   {
     "id": "B-804B",
@@ -3438,7 +3438,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-F.webp"
   },
   {
     "id": "B-805A",
@@ -3458,7 +3458,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-G.webp"
   },
   {
     "id": "B-805B",
@@ -3477,7 +3477,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-H.webp"
   },
   {
     "id": "B-901",
@@ -3514,7 +3514,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/planet/L2-k2-A.webp"
   },
   {
     "id": "B-902A",
@@ -3534,7 +3534,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-B.webp"
   },
   {
     "id": "B-902B",
@@ -3553,7 +3553,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-C.webp"
   },
   {
     "id": "B-903",
@@ -3573,7 +3573,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k1-D.webp"
   },
   {
     "id": "B-904A",
@@ -3593,7 +3593,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/planet/L2-k1-E.webp"
   },
   {
     "id": "B-904B",
@@ -3613,7 +3613,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-F.webp"
   },
   {
     "id": "B-905A",
@@ -3633,7 +3633,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-G.webp"
   },
   {
     "id": "B-905B",
@@ -3652,7 +3652,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-1.svg"
+    "floorPlan": "images/planet/L2-k2-H.webp"
   },
   {
     "id": "B-1001",
@@ -3672,7 +3672,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/planet/L2-k10-A.webp"
   },
   {
     "id": "B-1002",
@@ -3692,7 +3692,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/planet/L2-k10-B.webp"
   },
   {
     "id": "B-1003",
@@ -3712,7 +3712,7 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/planet/L2-k10-C.webp"
   },
   {
     "id": "B-1004",
@@ -3732,6 +3732,6 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/planet/L2-k10-D.webp"
   }
 ]

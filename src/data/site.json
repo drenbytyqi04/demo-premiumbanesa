@@ -6,13 +6,18 @@
   },
   "facts": {
     "delivery": null,
-    "parking": null,
+    "parking": 104,
     "courtyardArea": null
   },
   "location": {
     "address": null,
-    "intro": "Adresa e saktë, distancat deri te shkollat, qendra dhe shërbimet, si dhe harta publikohen sapo të konfirmohen nga investitori.",
-    "distances": [],
+    "intro": "Kompleksi ndodhet në Bar të Malit të Zi, rreth 900 m nga deti në perëndim, me malet në veri dhe në lindje. Adresa e saktë dhe harta publikohen sapo të konfirmohen nga investitori.",
+    "distances": [
+      {
+        "place": "Deti",
+        "time": "rreth 900 m"
+      }
+    ],
     "map": null
   },
   "features": [
@@ -38,13 +43,13 @@
     },
     {
       "icon": "leaf",
-      "title": "Kulme të gjelbra",
-      "text": "Sipas renderave të projektit, kulmet janë të gjelbëruara."
+      "title": "Gjelbërim dhe kënd lojërash",
+      "text": "Oborr i gjelbëruar me ulëse dhe kënd lojërash për fëmijë; bimë edhe në tarraca dhe ballkone."
     },
     {
       "icon": "parking",
       "title": "Parkingu",
-      "text": null
+      "text": "104 vende në garazhin nëntokësor, 14 prej tyre për persona me aftësi të kufizuara. Ashensorët zbresin deri në garazh."
     }
   ],
   "payment": {
@@ -80,56 +85,105 @@
   },
   "gallery": {
     "title": "Projekti nga çdo kënd",
-    "text": "Renderat e projektit nga rruga, nga oborri dhe nga ajri.",
+    "text": "Renderat e studios nga rruga, nga oborri, mes lamelave dhe nga ajri.",
     "images": [
       {
-        "src": "images/projekti/pamja-majtas.jpg",
-        "thumb": "images/projekti/pamja-majtas-900.jpg",
-        "width": 2000,
-        "height": 1594,
-        "alt": "Pamja e plotë e ndërtesës nga rruga"
+        "src": "images/renderat/fasada-rruga.webp",
+        "thumb": "images/renderat/fasada-rruga-900.webp",
+        "width": 2400,
+        "height": 1610,
+        "alt": "Fasada nga rruga: dy lamelat dhe kati i fundit që i lidh"
       },
       {
-        "src": "images/projekti/pamja-ajrore-3-origjinal.webp",
-        "thumb": "images/projekti/pamja-ajrore-3-900.jpg",
-        "width": 2000,
-        "height": 911,
-        "alt": "Pamja ajrore e ndërtesës dhe e lagjes përreth"
+        "src": "images/renderat/oborri-lamelat.webp",
+        "thumb": "images/renderat/oborri-lamelat-900.webp",
+        "width": 2400,
+        "height": 1925,
+        "alt": "Dy lamelat nga oborri, me hyrjen dhe gjelbërimin"
       },
       {
-        "src": "images/projekti/kendi.jpg",
-        "thumb": "images/projekti/kendi-900.jpg",
-        "width": 1500,
-        "height": 1500,
-        "alt": "Këndi i ndërtesës, me katin e fundit që bashkon dy lamelat"
+        "src": "images/renderat/mes-lamelave.webp",
+        "thumb": "images/renderat/mes-lamelave-900.webp",
+        "width": 1925,
+        "height": 2400,
+        "alt": "Hapësira e lartë mes dy lamelave, nën katin e fundit"
       },
       {
-        "src": "images/projekti/mes-krahve.jpg",
-        "thumb": "images/projekti/mes-krahve-900.jpg",
-        "width": 1604,
-        "height": 2000,
-        "alt": "Hapësira mes dy lamelave, me dyqanet në katin përdhes"
+        "src": "images/renderat/kendi-perendim.webp",
+        "thumb": "images/renderat/kendi-perendim-900.webp",
+        "width": 2400,
+        "height": 1610,
+        "alt": "Ndërtesa nga këndi, me lokalet në katin përdhes"
       },
       {
-        "src": "images/projekti/pamja-ballore.jpg",
-        "thumb": "images/projekti/pamja-ballore-900.jpg",
-        "width": 2000,
-        "height": 1328,
-        "alt": "Fasada nga rruga kryesore"
+        "src": "images/renderat/kendi-gjelber.webp",
+        "thumb": "images/renderat/kendi-gjelber-900.webp",
+        "width": 2400,
+        "height": 1610,
+        "alt": "Pamje nga gjelbërimi në anën e rrugës"
       },
       {
-        "src": "images/projekti/oborri.jpg",
-        "thumb": "images/projekti/oborri-900.jpg",
-        "width": 2000,
-        "height": 1604,
+        "src": "images/renderat/oborri-hyrja.webp",
+        "thumb": "images/renderat/oborri-hyrja-900.webp",
+        "width": 2304,
+        "height": 1856,
         "alt": "Oborri i brendshëm dhe hyrja e banorëve"
       },
       {
-        "src": "images/projekti/nga-poshte.jpg",
-        "thumb": "images/projekti/nga-poshte-900.jpg",
-        "width": 2000,
-        "height": 1125,
-        "alt": "Fasada e parë nga poshtë"
+        "src": "images/renderat/kendi-lindje.webp",
+        "thumb": "images/renderat/kendi-lindje-900.webp",
+        "width": 2304,
+        "height": 1856,
+        "alt": "Ndërtesa nga ana lindore"
+      },
+      {
+        "src": "images/renderat/lokalet.webp",
+        "thumb": "images/renderat/lokalet-900.webp",
+        "width": 2400,
+        "height": 1340,
+        "alt": "Lokalet afariste në katin përdhes"
+      },
+      {
+        "src": "images/renderat/kendi-larte.webp",
+        "thumb": "images/renderat/kendi-larte-900.webp",
+        "width": 2048,
+        "height": 2048,
+        "alt": "Kati i fundit që del mbi fasadë"
+      },
+      {
+        "src": "images/renderat/porta.webp",
+        "thumb": "images/renderat/porta-900.webp",
+        "width": 1856,
+        "height": 2304,
+        "alt": "Porta dhjetë kate mes lamelave"
+      },
+      {
+        "src": "images/renderat/ballkonet.webp",
+        "thumb": "images/renderat/ballkonet-900.webp",
+        "width": 1856,
+        "height": 2304,
+        "alt": "Brezat e ballkoneve në qoshe"
+      },
+      {
+        "src": "images/renderat/tarracat.webp",
+        "thumb": "images/renderat/tarracat-900.webp",
+        "width": 1856,
+        "height": 2304,
+        "alt": "Tarracat me gjelbërim"
+      },
+      {
+        "src": "images/renderat/nga-poshte.webp",
+        "thumb": "images/renderat/nga-poshte-900.webp",
+        "width": 2400,
+        "height": 1350,
+        "alt": "Pamje nga poshtë drejt katit të fundit"
+      },
+      {
+        "src": "images/renderat/montazh-ajror.webp",
+        "thumb": "images/renderat/montazh-ajror-900.webp",
+        "width": 2400,
+        "height": 1792,
+        "alt": "Montazh: ndërtesa në lagje, pamje nga ajri"
       }
     ]
   },
@@ -202,11 +256,15 @@
     },
     {
       "q": "A përfshihet parkingu në çmim?",
-      "a": "Të dhënat për parkingun (numri i vendeve dhe çmimi) publikohen së shpejti."
+      "a": "Kompleksi ka 104 vende parkimi në dy katet nëntokësore, 14 prej tyre për persona me aftësi të kufizuara. Hyrja është me rampë nga oborri dhe ashensorët zbresin deri në garazh. Çmimin e vendit të parkimit e konfirmon zyra e shitjes."
     },
     {
       "q": "Në çfarë gjendje dorëzohet banesa?",
-      "a": "Specifikimi teknik i dorëzimit publikohet pasi të miratohet nga investitori. Deri atëherë, pyesni zyrën e shitjes."
+      "a": "Sipas përshkrimit teknik: fasadë ventiluese me panele Fundermax, termoizolim me lesh guri 5 dhe 10 cm, dritare PVC me xham 4+12+4 të tipit \"Four Season\" dhe roleta, dyer të brendshme druri, derë hyrëse metalike dhe dysheme laminat. Nëse përfshihen kuzhina, pajisjet dhe klimat e konfirmon investitori."
+    },
+    {
+      "q": "Çfarë ka ndërtesa për sigurinë dhe komoditetin?",
+      "a": "Dy ashensorë për hyrje (edhe për persona me aftësi të kufizuara), video-interfon, sistem kundër zjarrit me detektorë tymi dhe sprinklerë, shkallë evakuimi të ndara nga korridori dhe garazh me derë që hapet vetëm me telekomandë."
     },
     {
       "q": "A mund ta ndryshoj planin e banesës?",

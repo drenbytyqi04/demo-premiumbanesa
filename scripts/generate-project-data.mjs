@@ -62,6 +62,25 @@ const WING = {
   B: { x0: 65, x1: 615, xL: 170, xR: 500, lines: [[995, 1000], [940, 935], [855, 830], [765, 735], [675, 635], [590, 540], [505, 440], [415, 345], [330, 245], [245, 150]] },
 }
 
+// Plan image per apartment type, cut from the studio's catalogue (public/images/planet/).
+// Lamela 1 (A): positions x01/A..x04 are types A..G. Lamela 2 (B): types follow the catalogue per floor.
+const L1_TYPES = { '01/A': 'A', '01/B': 'B', '02/A': 'C', '02/B': 'D', '03/A': 'E', '03/B': 'F', '04': 'G' }
+function planImage(wing, floor, number) {
+  const pos = number.slice(String(floor).length) // '101/A' on floor 1 -> '01/A'
+  if (wing === 'A') {
+    const t = L1_TYPES[pos]
+    if (floor === 1) return `L1-k1-${t}`
+    if (floor === 10 && t === 'A') return 'L1-k10-A'
+    return `L1-k2-${t}`
+  }
+  if (floor === 10) return `L2-k10-${{ '01': 'A', '02': 'B', '03': 'C', '04': 'D' }[pos]}`
+  const t = floor === 1
+    ? { '01': 'A', '02/A': 'B', '02/B': 'C', '03': 'D', '04/A': 'E', '04/B': 'F', '05': 'G', '06': 'H' }[pos]
+    : { '01': 'A', '02/A': 'B', '02/B': 'C', '03': 'D', '04/A': 'E', '04/B': 'F', '05': 'G', '05/A': 'G', '06': 'H', '05/B': 'H' }[pos]
+  // types C, D and E are the same on floors 1-9, so the catalogue shows them once (floor-1 pages)
+  return ['C', 'D', 'E'].includes(t) || floor === 1 ? `L2-k1-${t}` : `L2-k2-${t}`
+}
+
 const r = (n) => Math.round(n)
 const shift = (pts, c) => pts.map(([x, y]) => [r(x - c.left), r(y - c.top)])
 
@@ -109,8 +128,8 @@ async function main() {
 
   const complex = {
     name: 'Rezidenca Aurora',
-    tagline: 'Jetesë premium në zemër të qytetit',
-    location: 'Prishtinë, Kosovë',
+    tagline: 'Jetesë premium pranë detit',
+    location: 'Bar, Mal i Zi',
     aerial: { image: `images/projekti/${heroImage}`, width: HERO_W, height: r(HERO.height * HERO_K) },
   }
   const buildings = [
@@ -147,7 +166,7 @@ async function main() {
       facadeId: poly ? `${wing}-front` : null,
       polygon: poly,
       panoramaSceneIds: rooms === 0 ? ['living', 'kitchen', 'bathroom'] : ['living', 'bedroom', 'kitchen', 'bathroom'],
-      floorPlan: `images/floorplans/plan-${Math.min(Math.max(rooms, 1), 4)}.svg`,
+      floorPlan: `images/planet/${planImage(wing, floor, number)}.webp`,
     })
   }
 

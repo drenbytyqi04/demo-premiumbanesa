@@ -30,7 +30,7 @@ export default function ApartmentPage() {
     ['Kati', String(apt.floor)],
     ['Numri', apt.number],
     ['Sipërfaqja neto', formatArea(apt.area)],
-    ...(apt.terrace ? ([['Tarraca', formatArea(apt.terrace)]] as [string, string][]) : []),
+    ...(apt.terrace ? ([['Prej saj tarraca', formatArea(apt.terrace)]] as [string, string][]) : []),
     ['Tipi', roomType(apt.rooms)],
     ['Çmimi / m²', apt.status === 'sold' || ppm === null ? '—' : `${formatNumber(ppm)} €`],
   ]
@@ -134,9 +134,9 @@ export default function ApartmentPage() {
             </dl>
 
             <div className="mt-5">
-              <div className="mb-2 flex items-baseline justify-between gap-3 text-sm font-medium text-navy-700">Plani i apartamentit <span className="text-xs font-normal text-navy-500">Plan ilustrues, jo projekt i miratuar</span></div>
+              <div className="mb-2 flex items-baseline justify-between gap-3 text-sm font-medium text-navy-700">Plani i apartamentit <span className="text-xs font-normal text-navy-500">Nga katalogu i projektit, me mobilim ilustrues</span></div>
               <a href={asset(apt.floorPlan)} target="_blank" rel="noreferrer" className="block overflow-hidden rounded-xs ring-1 ring-navy-100 transition hover:ring-gold-400">
-                <img src={asset(apt.floorPlan)} alt={`Plan ilustrues: ${unitTypeLabel(apt.rooms)}`} className="w-full bg-white" />
+                <img src={asset(apt.floorPlan)} alt={`Plani i banesës ${apt.number}: ${unitTypeLabel(apt.rooms)}`} className="w-full bg-[#ece7e8]" />
               </a>
             </div>
 

@@ -27,7 +27,7 @@ export default function UnitTypes() {
     <section className="bg-paper py-24 sm:py-36" aria-labelledby="types-title">
       <div className="mx-auto max-w-[1400px] px-5 sm:px-8">
         <RevealHeading id="types-title" className="max-w-2xl font-display text-[2.6rem] leading-[1.02] text-navy-950 sm:text-6xl">{areas ? `Katër tipologji, nga ${Math.floor(areas[0])} deri në ${Math.ceil(areas[1])} m²` : 'Katër tipologji'}</RevealHeading>
-        <p className="mt-4 max-w-xl text-lg text-navy-600">Sipërfaqet, çmimet dhe planet janë ilustruese deri në konfirmimin nga investitori.</p>
+        <p className="mt-4 max-w-xl text-lg text-navy-600">Planet dhe sipërfaqet janë nga katalogu i projektit. Çmimet janë ilustruese deri në konfirmimin nga investitori.</p>
 
         <ul className="mt-12 divide-y divide-stone-200 border-y border-stone-200">
           {types.map((t) => (
@@ -37,7 +37,7 @@ export default function UnitTypes() {
                 className="group grid grid-cols-[96px_1fr] items-center gap-x-4 gap-y-4 py-6 transition sm:grid-cols-[180px_1fr_auto] sm:gap-8"
               >
                 <div className="overflow-hidden rounded-xs bg-white p-2 ring-1 ring-stone-200 transition group-hover:ring-gold-500">
-                  <img src={asset(t.plan)} alt={`Plan ilustrues: ${unitTypeLabel(t.rooms)}`} className="aspect-[10/7] w-full object-contain" loading="lazy" />
+                  <img src={asset(t.plan)} alt={`Plan shembull: ${unitTypeLabel(t.rooms)}`} className="aspect-[10/7] w-full bg-[#ece7e8] object-contain" loading="lazy" />
                 </div>
                 <div>
                   <h3 className="font-display text-2xl leading-tight text-navy-950 sm:text-4xl">{unitTypeLabel(t.rooms)}</h3>
