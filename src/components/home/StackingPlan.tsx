@@ -112,7 +112,7 @@ export default function StackingPlan() {
           <p className="min-h-6 text-sm text-navy-700" aria-live="polite">
             {focus ? (
               <>
-                <strong className="font-semibold text-navy-900">Banesa {focus.id}</strong>, {roomsLabel(focus.rooms)}, {formatArea(focus.area)}
+                <strong className="font-semibold text-navy-900">Banesa {focus.number}</strong>, {roomsLabel(focus.rooms)}, {formatArea(focus.area)}
                 {focus.status === 'sold' ? ', e shitur' : `, ${formatPrice(focus.price)}`}
               </>
             ) : (

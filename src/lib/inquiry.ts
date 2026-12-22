@@ -13,7 +13,7 @@ export const inquirySchema = z.object({
     .pipe(z.string().regex(/^\+?\d{8,15}$/, 'Shkruani një numër telefoni, p.sh. +383 44 123 456.')),
   email: z.union([z.literal(''), z.email('Kjo adresë emaili nuk duket e saktë.').max(200)]),
   buildingId: z.string().max(20),
-  rooms: z.union([z.literal(''), z.enum(['1', '2', '3', '4'])]),
+  rooms: z.union([z.literal(''), z.enum(['0', '1', '2', '3', '4'])]),
   apartmentId: z.string().max(20),
   message: z.string().trim().max(1000, 'Mesazhi mund të ketë deri në 1000 shenja.'),
   consent: z.boolean().refine((v) => v, 'Duhet të pranoni përpunimin e të dhënave për t’ju kontaktuar.'),

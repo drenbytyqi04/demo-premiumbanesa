@@ -26,7 +26,7 @@ export const formatPrice = (v: number) => eur.format(v)
 export const formatArea = (v: number) => `${num.format(v)} m²`
 export const formatNumber = (v: number) => num.format(v)
 
-export const roomsLabel = (n: number) => (n === 1 ? '1 dhomë' : `${n} dhoma`)
+export const roomsLabel = (n: number) => (n === 0 ? 'garsonjerë' : n === 1 ? '1 dhomë gjumi' : `${n} dhoma gjumi`)
 
 /** Resolve a /public asset path so it works under any base URL. */
 export const asset = (path: string) =>

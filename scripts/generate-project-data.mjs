@@ -5,11 +5,12 @@
 // - crops the hero (whole building) and one facade image per wing out of the renders
 // - writes src/data/complex.json, buildings.json, apartments.json with polygons that match them
 //
-// Apartment numbers, prices and statuses are DEMO values until the studio's table arrives
-// (2 wings × 10 floors × 7 apartments = 140). Polygons are approximations measured on the
-// renders – refine them in #/admin/poligonet.
+// Apartments (numbers, bedrooms, net area, terrace) come from the architect's floor plans,
+// read into scripts/data/planimetrite.json: 146 apartments (A: 7 per floor, B: 8 per floor on
+// 1-9 and 4 on floor 10). Prices and statuses are still DEMO values until the sales table
+// arrives. Polygons are approximations measured on the renders – refine them in #/admin/poligonet.
 import { createRequire } from 'node:module'
-import { mkdirSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 
 const ROOT = join(import.meta.dirname, '..')
@@ -18,8 +19,10 @@ const IMG = join(ROOT, 'public', 'images', 'projekti')
 const DATA = join(ROOT, 'src', 'data')
 
 const FLOORS = 10
-const UNITS = 7 // per wing per floor
-const FRONT_UNITS = { A: 4, B: 3 } // apartments visible on the street facade, the rest face the courtyard
+const PLAN_UNITS = JSON.parse(readFileSync(join(ROOT, 'scripts', 'data', 'planimetrite.json'), 'utf8')).units
+// apartments on the street facade (pamja-ballore), west -> east; the rest face the courtyard or the sides.
+// Lamela A: four per floor. Lamela B: its street end is one large apartment (x01) per floor.
+const FRONT = { A: (f) => [`${f}01/B`, `${f}02/A`, `${f}02/B`, `${f}03/A`], B: (f) => [`${f}01`] }
 
 // ------------------------------------------------------------------ crops (source: 2000px renders)
 // hero: cut from the ORIGINAL aerial render (not the re-compressed copy), never upscaled,
@@ -29,8 +32,8 @@ const HERO_W = HERO.width
 const HERO_K = 1
 // Both wings share one wide street-facade image (the whole front of the building);
 // each wing's page shows only its own apartments on it.
-const FRONT = { file: 'pamja-ballore.jpg', left: 100, top: 40, width: 1800, height: 1250 }
-const FACADE = { A: FRONT, B: FRONT }
+const FRONT_IMG = { file: 'pamja-ballore.jpg', left: 100, top: 40, width: 1800, height: 1250 }
+const FACADE = { A: FRONT_IMG, B: FRONT_IMG }
 // Lamela B's lines below were measured on an earlier close-up crop; this is where that crop sat in the render
 const B_ORIGIN = { left: 1030, top: 150 }
 
@@ -102,7 +105,7 @@ async function main() {
       .webp({ quality: 92, smartSubsample: true, effort: 6 })
       .toFile(join(IMG, 'hero.webp'))
   heroImage = full ? HERO.file : 'hero.webp'
-  await crop(FRONT, 'fasada.jpg')
+  await crop(FRONT_IMG, 'fasada.jpg')
 
   const complex = {
     name: 'Rezidenca Aurora',
@@ -122,33 +125,30 @@ async function main() {
 
   const rand = mulberry32(20261009)
   const apartments = []
-  for (const b of buildings) {
-    for (let floor = 1; floor <= FLOORS; floor++) {
-      for (let unit = 1; unit <= UNITS; unit++) {
-        const x = rand()
-        const status = x < 0.5 ? 'available' : x < 0.85 ? 'sold' : 'reserved'
-        const rooms = 1 + Math.floor(rand() * 4)
-        const [minA, maxA] = [[45, 62], [58, 85], [78, 108], [98, 130]][rooms - 1]
-        const area = Math.round((minA + rand() * (maxA - minA)) * 10) / 10
-        const perM2 = 1200 + rand() * 450 + (floor - 1) * 21
-        const number = `${floor}${String(unit).padStart(2, '0')}`
-        const poly = unit <= FRONT_UNITS[b.id] ? facadePolygon(b.id, floor, unit - 1, FRONT_UNITS[b.id]) : null
-        apartments.push({
-          id: `${b.id}-${number}`,
-          buildingId: b.id,
-          floor,
-          number,
-          area,
-          rooms,
-          price: Math.round((area * perM2) / 500) * 500,
-          status,
-          facadeId: poly ? `${b.id}-front` : null,
-          polygon: poly,
-          panoramaSceneIds: rooms === 1 ? ['living', 'kitchen', 'bathroom'] : ['living', 'bedroom', 'kitchen', 'bathroom'],
-          floorPlan: `images/floorplans/plan-${rooms}.svg`,
-        })
-      }
-    }
+  for (const u of PLAN_UNITS) {
+    const { wing, floor, number, bedrooms: rooms, area, terrace } = u
+    // DEMO sales data
+    const x = rand()
+    const status = x < 0.5 ? 'available' : x < 0.85 ? 'sold' : 'reserved'
+    const perM2 = 1200 + rand() * 450 + (floor - 1) * 21
+    const front = FRONT[wing](floor)
+    const slot = front.indexOf(number)
+    const poly = slot >= 0 ? facadePolygon(wing, floor, slot, front.length) : null
+    apartments.push({
+      id: `${wing}-${number.replace('/', '')}`,
+      buildingId: wing,
+      floor,
+      number,
+      area,
+      ...(terrace > 0 ? { terrace } : {}),
+      rooms,
+      price: Math.round((area * perM2) / 500) * 500,
+      status,
+      facadeId: poly ? `${wing}-front` : null,
+      polygon: poly,
+      panoramaSceneIds: rooms === 0 ? ['living', 'kitchen', 'bathroom'] : ['living', 'bedroom', 'kitchen', 'bathroom'],
+      floorPlan: `images/floorplans/plan-${Math.min(Math.max(rooms, 1), 4)}.svg`,
+    })
   }
 
   writeFileSync(join(DATA, 'complex.json'), JSON.stringify(complex, null, 2) + '\n')

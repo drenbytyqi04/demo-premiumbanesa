@@ -34,7 +34,7 @@ test('aerial wing → facade apartment → apartment page', async ({ page }) => 
   await expect(page).toHaveURL(/#\/buildings\/B$/)
   if (isMobile(page)) await page.locator('a[href^="#/apartments/B-"]').first().click()
   else await page.locator('polygon.overlay-shape').first().click({ force: true })
-  await expect(page).toHaveURL(/#\/apartments\/B-\d+$/)
+  await expect(page).toHaveURL(/#\/apartments\/B-\d+[AB]?$/)
   await expect(page.getByRole('heading', { name: /Apartamenti/ }).first()).toBeVisible()
 })
 
@@ -49,7 +49,7 @@ test('wing polygons are reachable by keyboard', async ({ page, browserName }) =>
 
 test('filters update the list and the URL, and back/forward restores them', async ({ page }) => {
   await page.goto('#/apartments')
-  await expect(page.getByText('140').first()).toBeVisible()
+  await expect(page.getByText('146').first()).toBeVisible()
   if (isMobile(page)) await page.getByRole('button', { name: /Filtro banesat/ }).click()
   await page.getByRole('button', { name: '2+1', exact: true }).click()
   await expect(page).toHaveURL(/dhoma=2/)
@@ -80,12 +80,12 @@ test('gallery opens, navigates and closes with the keyboard', async ({ page }) =
 })
 
 test('panorama loads on the apartment page', async ({ page }) => {
-  await page.goto('#/apartments/A-101')
+  await page.goto('#/apartments/A-104')
   await expect(page.locator('.pnlm-container, [role="alert"]').first()).toBeVisible({ timeout: 15_000 })
 })
 
 test('inquiry form: validation, success in demo mode', async ({ page }) => {
-  await page.goto('#/?s=kontakt&banesa=A-101')
+  await page.goto('#/?s=kontakt&banesa=A-104')
   const form = page.getByRole('form', { name: 'Kërkesë për takim' })
   await expect(form).toBeVisible()
   await expect(form.getByText(/Kërkesë për banesën/)).toBeVisible()
@@ -99,7 +99,7 @@ test('inquiry form: validation, success in demo mode', async ({ page }) => {
   await expect(page.getByText('Faleminderit, Arta')).toBeVisible()
   const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('aurora-demo-inquiries-v1') ?? '[]'))
   expect(stored).toHaveLength(1)
-  expect(stored[0]).toMatchObject({ apartmentId: 'A-101', phone: '+38344123456' })
+  expect(stored[0]).toMatchObject({ apartmentId: 'A-104', phone: '+38344123456' })
 })
 
 test('admin requires login; demo admin can edit an apartment', async ({ page }) => {
@@ -118,7 +118,7 @@ test('no horizontal overflow at common widths', async ({ page }) => {
   test.skip(isMobile(page))
   for (const width of [320, 375, 768, 1024, 1440, 1920]) {
     await page.setViewportSize({ width, height: 900 })
-    for (const route of ['#/', '#/buildings/A', '#/apartments', '#/apartments/A-101']) {
+    for (const route of ['#/', '#/buildings/A', '#/apartments', '#/apartments/A-104']) {
       await page.goto(route)
       await page.waitForTimeout(400)
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)

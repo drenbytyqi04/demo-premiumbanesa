@@ -1,12 +1,33 @@
 [
   {
-    "id": "A-101",
+    "id": "A-101A",
     "buildingId": "A",
     "floor": 1,
-    "number": "101",
-    "area": 59.1,
-    "rooms": 2,
-    "price": 77500,
+    "number": "101/A",
+    "area": 59.16,
+    "terrace": 11.63,
+    "rooms": 1,
+    "price": 82000,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "A-101B",
+    "buildingId": "A",
+    "floor": 1,
+    "number": "101/B",
+    "area": 55.8,
+    "terrace": 8.22,
+    "rooms": 1,
+    "price": 73500,
     "status": "available",
     "facadeId": "A-front",
     "polygon": [
@@ -33,16 +54,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-102",
+    "id": "A-102A",
     "buildingId": "A",
     "floor": 1,
-    "number": "102",
-    "area": 58.4,
+    "number": "102/A",
+    "area": 48.05,
+    "terrace": 4.97,
     "rooms": 1,
-    "price": 78000,
+    "price": 59500,
     "status": "sold",
     "facadeId": "A-front",
     "polygon": [
@@ -65,20 +87,22 @@
     ],
     "panoramaSceneIds": [
       "living",
+      "bedroom",
       "kitchen",
       "bathroom"
     ],
     "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-103",
+    "id": "A-102B",
     "buildingId": "A",
     "floor": 1,
-    "number": "103",
-    "area": 52.4,
+    "number": "102/B",
+    "area": 51.93,
+    "terrace": 8.13,
     "rooms": 1,
-    "price": 72500,
-    "status": "available",
+    "price": 69500,
+    "status": "sold",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -100,20 +124,22 @@
     ],
     "panoramaSceneIds": [
       "living",
+      "bedroom",
       "kitchen",
       "bathroom"
     ],
     "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-104",
+    "id": "A-103A",
     "buildingId": "A",
     "floor": 1,
-    "number": "104",
-    "area": 62.7,
-    "rooms": 2,
-    "price": 102500,
-    "status": "sold",
+    "number": "103/A",
+    "area": 54.58,
+    "terrace": 8.03,
+    "rooms": 1,
+    "price": 66000,
+    "status": "available",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -139,53 +165,57 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-105",
+    "id": "A-103B",
     "buildingId": "A",
     "floor": 1,
-    "number": "105",
-    "area": 75.2,
-    "rooms": 2,
-    "price": 113500,
-    "status": "reserved",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-2.svg"
-  },
-  {
-    "id": "A-106",
-    "buildingId": "A",
-    "floor": 1,
-    "number": "106",
-    "area": 51.1,
+    "number": "103/B",
+    "area": 58.75,
+    "terrace": 12.08,
     "rooms": 1,
-    "price": 77500,
+    "price": 81000,
     "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
       "living",
+      "bedroom",
       "kitchen",
       "bathroom"
     ],
     "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-107",
+    "id": "A-104",
     "buildingId": "A",
     "floor": 1,
-    "number": "107",
-    "area": 81.4,
-    "rooms": 3,
-    "price": 115500,
+    "number": "104",
+    "area": 55.19,
+    "terrace": 11.12,
+    "rooms": 1,
+    "price": 72500,
+    "status": "sold",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "A-201A",
+    "buildingId": "A",
+    "floor": 2,
+    "number": "201/A",
+    "area": 55.36,
+    "terrace": 7.83,
+    "rooms": 1,
+    "price": 91500,
     "status": "available",
     "facadeId": null,
     "polygon": null,
@@ -195,17 +225,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-201",
+    "id": "A-201B",
     "buildingId": "A",
     "floor": 2,
-    "number": "201",
-    "area": 111.7,
-    "rooms": 4,
-    "price": 150500,
-    "status": "sold",
+    "number": "201/B",
+    "area": 55.42,
+    "terrace": 7.82,
+    "rooms": 1,
+    "price": 74500,
+    "status": "reserved",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -231,17 +262,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-202",
+    "id": "A-202A",
     "buildingId": "A",
     "floor": 2,
-    "number": "202",
-    "area": 57.4,
+    "number": "202/A",
+    "area": 48.36,
+    "terrace": 5.19,
     "rooms": 1,
-    "price": 96000,
-    "status": "reserved",
+    "price": 74000,
+    "status": "sold",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -263,20 +295,22 @@
     ],
     "panoramaSceneIds": [
       "living",
+      "bedroom",
       "kitchen",
       "bathroom"
     ],
     "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-203",
+    "id": "A-202B",
     "buildingId": "A",
     "floor": 2,
-    "number": "203",
-    "area": 76.8,
-    "rooms": 2,
-    "price": 112500,
-    "status": "sold",
+    "number": "202/B",
+    "area": 52.02,
+    "terrace": 8.13,
+    "rooms": 1,
+    "price": 64000,
+    "status": "available",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -302,17 +336,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-204",
+    "id": "A-203A",
     "buildingId": "A",
     "floor": 2,
-    "number": "204",
-    "area": 53.5,
+    "number": "203/A",
+    "area": 54.58,
+    "terrace": 8.03,
     "rooms": 1,
-    "price": 80000,
-    "status": "sold",
+    "price": 83500,
+    "status": "available",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -334,37 +369,61 @@
     ],
     "panoramaSceneIds": [
       "living",
+      "bedroom",
       "kitchen",
       "bathroom"
     ],
     "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-205",
+    "id": "A-203B",
     "buildingId": "A",
     "floor": 2,
-    "number": "205",
-    "area": 46.7,
+    "number": "203/B",
+    "area": 54.7,
+    "terrace": 8.03,
     "rooms": 1,
-    "price": 72500,
+    "price": 82000,
     "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
       "living",
+      "bedroom",
       "kitchen",
       "bathroom"
     ],
     "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-206",
+    "id": "A-204",
     "buildingId": "A",
     "floor": 2,
-    "number": "206",
-    "area": 59.5,
-    "rooms": 2,
-    "price": 78000,
+    "number": "204",
+    "area": 51.59,
+    "terrace": 7.51,
+    "rooms": 1,
+    "price": 74500,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "A-301A",
+    "buildingId": "A",
+    "floor": 3,
+    "number": "301/A",
+    "area": 55.36,
+    "terrace": 7.83,
+    "rooms": 1,
+    "price": 89500,
     "status": "sold",
     "facadeId": null,
     "polygon": null,
@@ -374,35 +433,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-207",
-    "buildingId": "A",
-    "floor": 2,
-    "number": "207",
-    "area": 94.9,
-    "rooms": 3,
-    "price": 157000,
-    "status": "available",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-3.svg"
-  },
-  {
-    "id": "A-301",
+    "id": "A-301B",
     "buildingId": "A",
     "floor": 3,
-    "number": "301",
-    "area": 83.3,
-    "rooms": 3,
-    "price": 134000,
+    "number": "301/B",
+    "area": 55.42,
+    "terrace": 7.82,
+    "rooms": 1,
+    "price": 75500,
     "status": "available",
     "facadeId": "A-front",
     "polygon": [
@@ -429,17 +470,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-302",
+    "id": "A-302A",
     "buildingId": "A",
     "floor": 3,
-    "number": "302",
-    "area": 105.3,
-    "rooms": 3,
-    "price": 175500,
-    "status": "sold",
+    "number": "302/A",
+    "area": 48.36,
+    "terrace": 5.19,
+    "rooms": 1,
+    "price": 63500,
+    "status": "reserved",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -465,17 +507,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-303",
+    "id": "A-302B",
     "buildingId": "A",
     "floor": 3,
-    "number": "303",
-    "area": 82,
-    "rooms": 3,
-    "price": 122500,
-    "status": "available",
+    "number": "302/B",
+    "area": 52.02,
+    "terrace": 8.13,
+    "rooms": 1,
+    "price": 88000,
+    "status": "sold",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -501,17 +544,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-304",
+    "id": "A-303A",
     "buildingId": "A",
     "floor": 3,
-    "number": "304",
-    "area": 59,
-    "rooms": 2,
-    "price": 80500,
-    "status": "available",
+    "number": "303/A",
+    "area": 54.58,
+    "terrace": 8.03,
+    "rooms": 1,
+    "price": 79000,
+    "status": "sold",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -537,17 +581,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-305",
+    "id": "A-303B",
     "buildingId": "A",
     "floor": 3,
-    "number": "305",
-    "area": 80.9,
-    "rooms": 2,
-    "price": 112000,
-    "status": "available",
+    "number": "303/B",
+    "area": 54.7,
+    "terrace": 8.03,
+    "rooms": 1,
+    "price": 81500,
+    "status": "sold",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -556,17 +601,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-306",
+    "id": "A-304",
     "buildingId": "A",
     "floor": 3,
-    "number": "306",
-    "area": 86.7,
-    "rooms": 3,
-    "price": 110000,
-    "status": "reserved",
+    "number": "304",
+    "area": 51.59,
+    "terrace": 7.51,
+    "rooms": 1,
+    "price": 69000,
+    "status": "sold",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -575,35 +621,37 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-307",
-    "buildingId": "A",
-    "floor": 3,
-    "number": "307",
-    "area": 74.9,
-    "rooms": 2,
-    "price": 124000,
-    "status": "available",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-2.svg"
-  },
-  {
-    "id": "A-401",
+    "id": "A-401A",
     "buildingId": "A",
     "floor": 4,
-    "number": "401",
-    "area": 129.7,
-    "rooms": 4,
-    "price": 201500,
+    "number": "401/A",
+    "area": 55.36,
+    "terrace": 7.83,
+    "rooms": 1,
+    "price": 85000,
+    "status": "sold",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "A-401B",
+    "buildingId": "A",
+    "floor": 4,
+    "number": "401/B",
+    "area": 55.42,
+    "terrace": 7.82,
+    "rooms": 1,
+    "price": 75500,
     "status": "available",
     "facadeId": "A-front",
     "polygon": [
@@ -630,16 +678,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-402",
+    "id": "A-402A",
     "buildingId": "A",
     "floor": 4,
-    "number": "402",
-    "area": 119.8,
-    "rooms": 4,
-    "price": 200000,
+    "number": "402/A",
+    "area": 48.36,
+    "terrace": 5.19,
+    "rooms": 1,
+    "price": 77500,
     "status": "available",
     "facadeId": "A-front",
     "polygon": [
@@ -666,17 +715,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-403",
+    "id": "A-402B",
     "buildingId": "A",
     "floor": 4,
-    "number": "403",
-    "area": 80.1,
-    "rooms": 2,
-    "price": 110000,
-    "status": "available",
+    "number": "402/B",
+    "area": 52.02,
+    "terrace": 8.13,
+    "rooms": 1,
+    "price": 72000,
+    "status": "sold",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -702,17 +752,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-404",
+    "id": "A-403A",
     "buildingId": "A",
     "floor": 4,
-    "number": "404",
-    "area": 73.3,
-    "rooms": 2,
-    "price": 115500,
-    "status": "sold",
+    "number": "403/A",
+    "area": 54.58,
+    "terrace": 8.03,
+    "rooms": 1,
+    "price": 73500,
+    "status": "available",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -738,73 +789,78 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-405",
+    "id": "A-403B",
     "buildingId": "A",
     "floor": 4,
-    "number": "405",
-    "area": 111.5,
-    "rooms": 4,
-    "price": 179500,
-    "status": "available",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-4.svg"
-  },
-  {
-    "id": "A-406",
-    "buildingId": "A",
-    "floor": 4,
-    "number": "406",
-    "area": 88.7,
-    "rooms": 3,
-    "price": 136000,
-    "status": "available",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-3.svg"
-  },
-  {
-    "id": "A-407",
-    "buildingId": "A",
-    "floor": 4,
-    "number": "407",
-    "area": 60.6,
+    "number": "403/B",
+    "area": 54.7,
+    "terrace": 8.03,
     "rooms": 1,
-    "price": 99500,
-    "status": "sold",
+    "price": 82500,
+    "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
       "living",
+      "bedroom",
       "kitchen",
       "bathroom"
     ],
     "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-501",
+    "id": "A-404",
+    "buildingId": "A",
+    "floor": 4,
+    "number": "404",
+    "area": 51.59,
+    "terrace": 7.51,
+    "rooms": 1,
+    "price": 87500,
+    "status": "sold",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "A-501A",
     "buildingId": "A",
     "floor": 5,
-    "number": "501",
-    "area": 92.8,
-    "rooms": 3,
-    "price": 136500,
-    "status": "reserved",
+    "number": "501/A",
+    "area": 55.36,
+    "terrace": 7.83,
+    "rooms": 1,
+    "price": 85500,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "A-501B",
+    "buildingId": "A",
+    "floor": 5,
+    "number": "501/B",
+    "area": 55.42,
+    "terrace": 7.82,
+    "rooms": 1,
+    "price": 91500,
+    "status": "available",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -830,17 +886,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-502",
+    "id": "A-502A",
     "buildingId": "A",
     "floor": 5,
-    "number": "502",
-    "area": 64,
-    "rooms": 2,
-    "price": 86000,
-    "status": "available",
+    "number": "502/A",
+    "area": 48.36,
+    "terrace": 5.19,
+    "rooms": 1,
+    "price": 76500,
+    "status": "sold",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -866,17 +923,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-503",
+    "id": "A-502B",
     "buildingId": "A",
     "floor": 5,
-    "number": "503",
-    "area": 79.2,
-    "rooms": 2,
-    "price": 130500,
-    "status": "available",
+    "number": "502/B",
+    "area": 52.02,
+    "terrace": 8.13,
+    "rooms": 1,
+    "price": 89000,
+    "status": "reserved",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -902,16 +960,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-504",
+    "id": "A-503A",
     "buildingId": "A",
     "floor": 5,
-    "number": "504",
-    "area": 62.5,
-    "rooms": 2,
-    "price": 97000,
+    "number": "503/A",
+    "area": 54.58,
+    "terrace": 8.03,
+    "rooms": 1,
+    "price": 85000,
     "status": "available",
     "facadeId": "A-front",
     "polygon": [
@@ -938,16 +997,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-505",
+    "id": "A-503B",
     "buildingId": "A",
     "floor": 5,
-    "number": "505",
-    "area": 104.4,
-    "rooms": 3,
-    "price": 156000,
+    "number": "503/B",
+    "area": 54.7,
+    "terrace": 8.03,
+    "rooms": 1,
+    "price": 84000,
     "status": "available",
     "facadeId": null,
     "polygon": null,
@@ -957,17 +1017,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-506",
+    "id": "A-504",
     "buildingId": "A",
     "floor": 5,
-    "number": "506",
-    "area": 117.3,
-    "rooms": 4,
-    "price": 159500,
-    "status": "sold",
+    "number": "504",
+    "area": 51.59,
+    "terrace": 7.51,
+    "rooms": 1,
+    "price": 76000,
+    "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -976,36 +1037,38 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-507",
-    "buildingId": "A",
-    "floor": 5,
-    "number": "507",
-    "area": 85.6,
-    "rooms": 3,
-    "price": 137000,
-    "status": "sold",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-3.svg"
-  },
-  {
-    "id": "A-601",
+    "id": "A-601A",
     "buildingId": "A",
     "floor": 6,
-    "number": "601",
-    "area": 66.8,
-    "rooms": 2,
-    "price": 97000,
-    "status": "reserved",
+    "number": "601/A",
+    "area": 55.36,
+    "terrace": 7.83,
+    "rooms": 1,
+    "price": 79000,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "A-601B",
+    "buildingId": "A",
+    "floor": 6,
+    "number": "601/B",
+    "area": 55.42,
+    "terrace": 7.82,
+    "rooms": 1,
+    "price": 81500,
+    "status": "available",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -1031,17 +1094,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-602",
+    "id": "A-602A",
     "buildingId": "A",
     "floor": 6,
-    "number": "602",
-    "area": 66.6,
-    "rooms": 2,
-    "price": 109500,
-    "status": "available",
+    "number": "602/A",
+    "area": 48.36,
+    "terrace": 5.19,
+    "rooms": 1,
+    "price": 70000,
+    "status": "sold",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -1067,17 +1131,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-603",
+    "id": "A-602B",
     "buildingId": "A",
     "floor": 6,
-    "number": "603",
-    "area": 126,
-    "rooms": 4,
-    "price": 167000,
-    "status": "available",
+    "number": "602/B",
+    "area": 52.02,
+    "terrace": 8.13,
+    "rooms": 1,
+    "price": 82000,
+    "status": "reserved",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -1103,16 +1168,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-604",
+    "id": "A-603A",
     "buildingId": "A",
     "floor": 6,
-    "number": "604",
-    "area": 46.4,
+    "number": "603/A",
+    "area": 54.58,
+    "terrace": 8.03,
     "rooms": 1,
-    "price": 65500,
+    "price": 72500,
     "status": "available",
     "facadeId": "A-front",
     "polygon": [
@@ -1135,19 +1201,21 @@
     ],
     "panoramaSceneIds": [
       "living",
+      "bedroom",
       "kitchen",
       "bathroom"
     ],
     "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-605",
+    "id": "A-603B",
     "buildingId": "A",
     "floor": 6,
-    "number": "605",
-    "area": 128.3,
-    "rooms": 4,
-    "price": 180000,
+    "number": "603/B",
+    "area": 54.7,
+    "terrace": 8.03,
+    "rooms": 1,
+    "price": 81500,
     "status": "available",
     "facadeId": null,
     "polygon": null,
@@ -1157,16 +1225,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-606",
+    "id": "A-604",
     "buildingId": "A",
     "floor": 6,
-    "number": "606",
-    "area": 78.6,
-    "rooms": 3,
-    "price": 120000,
+    "number": "604",
+    "area": 51.59,
+    "terrace": 7.51,
+    "rooms": 1,
+    "price": 88500,
     "status": "sold",
     "facadeId": null,
     "polygon": null,
@@ -1176,36 +1245,38 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-607",
-    "buildingId": "A",
-    "floor": 6,
-    "number": "607",
-    "area": 99.7,
-    "rooms": 3,
-    "price": 144000,
-    "status": "sold",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-3.svg"
-  },
-  {
-    "id": "A-701",
+    "id": "A-701A",
     "buildingId": "A",
     "floor": 7,
-    "number": "701",
-    "area": 84.7,
-    "rooms": 2,
-    "price": 148500,
-    "status": "sold",
+    "number": "701/A",
+    "area": 55.36,
+    "terrace": 7.83,
+    "rooms": 1,
+    "price": 97000,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "A-701B",
+    "buildingId": "A",
+    "floor": 7,
+    "number": "701/B",
+    "area": 55.42,
+    "terrace": 7.82,
+    "rooms": 1,
+    "price": 89500,
+    "status": "reserved",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -1231,17 +1302,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-702",
+    "id": "A-702A",
     "buildingId": "A",
     "floor": 7,
-    "number": "702",
-    "area": 59.1,
-    "rooms": 2,
-    "price": 92500,
-    "status": "sold",
+    "number": "702/A",
+    "area": 48.36,
+    "terrace": 5.19,
+    "rooms": 1,
+    "price": 80500,
+    "status": "available",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -1267,16 +1339,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-703",
+    "id": "A-702B",
     "buildingId": "A",
     "floor": 7,
-    "number": "703",
-    "area": 59.8,
-    "rooms": 2,
-    "price": 80000,
+    "number": "702/B",
+    "area": 52.02,
+    "terrace": 8.13,
+    "rooms": 1,
+    "price": 90000,
     "status": "sold",
     "facadeId": "A-front",
     "polygon": [
@@ -1303,16 +1376,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-704",
+    "id": "A-703A",
     "buildingId": "A",
     "floor": 7,
-    "number": "704",
-    "area": 58,
-    "rooms": 2,
-    "price": 95500,
+    "number": "703/A",
+    "area": 54.58,
+    "terrace": 8.03,
+    "rooms": 1,
+    "price": 83000,
     "status": "available",
     "facadeId": "A-front",
     "polygon": [
@@ -1339,16 +1413,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-705",
+    "id": "A-703B",
     "buildingId": "A",
     "floor": 7,
-    "number": "705",
-    "area": 128.1,
-    "rooms": 4,
-    "price": 171000,
+    "number": "703/B",
+    "area": 54.7,
+    "terrace": 8.03,
+    "rooms": 1,
+    "price": 78500,
     "status": "sold",
     "facadeId": null,
     "polygon": null,
@@ -1358,35 +1433,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-706",
+    "id": "A-704",
     "buildingId": "A",
     "floor": 7,
-    "number": "706",
-    "area": 88.4,
-    "rooms": 3,
-    "price": 140000,
-    "status": "available",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-3.svg"
-  },
-  {
-    "id": "A-707",
-    "buildingId": "A",
-    "floor": 7,
-    "number": "707",
-    "area": 81.3,
-    "rooms": 3,
-    "price": 141500,
+    "number": "704",
+    "area": 51.59,
+    "terrace": 7.51,
+    "rooms": 1,
+    "price": 75500,
     "status": "sold",
     "facadeId": null,
     "polygon": null,
@@ -1396,17 +1453,38 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-801",
+    "id": "A-801A",
     "buildingId": "A",
     "floor": 8,
-    "number": "801",
-    "area": 122.1,
-    "rooms": 4,
-    "price": 185500,
-    "status": "reserved",
+    "number": "801/A",
+    "area": 55.36,
+    "terrace": 7.83,
+    "rooms": 1,
+    "price": 92000,
+    "status": "sold",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "A-801B",
+    "buildingId": "A",
+    "floor": 8,
+    "number": "801/B",
+    "area": 55.42,
+    "terrace": 7.82,
+    "rooms": 1,
+    "price": 98000,
+    "status": "available",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -1432,16 +1510,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-802",
+    "id": "A-802A",
     "buildingId": "A",
     "floor": 8,
-    "number": "802",
-    "area": 102.8,
-    "rooms": 3,
-    "price": 153000,
+    "number": "802/A",
+    "area": 48.36,
+    "terrace": 5.19,
+    "rooms": 1,
+    "price": 82000,
     "status": "available",
     "facadeId": "A-front",
     "polygon": [
@@ -1468,17 +1547,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-803",
+    "id": "A-802B",
     "buildingId": "A",
     "floor": 8,
-    "number": "803",
-    "area": 79.5,
-    "rooms": 3,
-    "price": 131000,
-    "status": "sold",
+    "number": "802/B",
+    "area": 52.02,
+    "terrace": 8.13,
+    "rooms": 1,
+    "price": 82500,
+    "status": "available",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -1504,16 +1584,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-804",
+    "id": "A-803A",
     "buildingId": "A",
     "floor": 8,
-    "number": "804",
-    "area": 101.8,
-    "rooms": 4,
-    "price": 137500,
+    "number": "803/A",
+    "area": 54.58,
+    "terrace": 8.03,
+    "rooms": 1,
+    "price": 88500,
     "status": "available",
     "facadeId": "A-front",
     "polygon": [
@@ -1540,17 +1621,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-805",
+    "id": "A-803B",
     "buildingId": "A",
     "floor": 8,
-    "number": "805",
-    "area": 82.7,
-    "rooms": 3,
-    "price": 133500,
-    "status": "available",
+    "number": "803/B",
+    "area": 54.7,
+    "terrace": 8.03,
+    "rooms": 1,
+    "price": 74500,
+    "status": "sold",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -1559,35 +1641,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-806",
+    "id": "A-804",
     "buildingId": "A",
     "floor": 8,
-    "number": "806",
-    "area": 106.4,
-    "rooms": 4,
-    "price": 160000,
-    "status": "available",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-4.svg"
-  },
-  {
-    "id": "A-807",
-    "buildingId": "A",
-    "floor": 8,
-    "number": "807",
-    "area": 79.9,
-    "rooms": 3,
-    "price": 132500,
+    "number": "804",
+    "area": 51.59,
+    "terrace": 7.51,
+    "rooms": 1,
+    "price": 89000,
     "status": "reserved",
     "facadeId": null,
     "polygon": null,
@@ -1597,16 +1661,37 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-901",
+    "id": "A-901A",
     "buildingId": "A",
     "floor": 9,
-    "number": "901",
-    "area": 103.2,
-    "rooms": 3,
-    "price": 145000,
+    "number": "901/A",
+    "area": 55.36,
+    "terrace": 7.83,
+    "rooms": 1,
+    "price": 94000,
+    "status": "reserved",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "A-901B",
+    "buildingId": "A",
+    "floor": 9,
+    "number": "901/B",
+    "area": 55.42,
+    "terrace": 7.82,
+    "rooms": 1,
+    "price": 86000,
     "status": "available",
     "facadeId": "A-front",
     "polygon": [
@@ -1633,17 +1718,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-902",
+    "id": "A-902A",
     "buildingId": "A",
     "floor": 9,
-    "number": "902",
-    "area": 65.2,
-    "rooms": 2,
-    "price": 118000,
-    "status": "reserved",
+    "number": "902/A",
+    "area": 48.36,
+    "terrace": 5.19,
+    "rooms": 1,
+    "price": 74500,
+    "status": "available",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -1669,16 +1755,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-903",
+    "id": "A-902B",
     "buildingId": "A",
     "floor": 9,
-    "number": "903",
-    "area": 79.9,
-    "rooms": 3,
-    "price": 143000,
+    "number": "902/B",
+    "area": 52.02,
+    "terrace": 8.13,
+    "rooms": 1,
+    "price": 74000,
     "status": "available",
     "facadeId": "A-front",
     "polygon": [
@@ -1705,17 +1792,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-904",
+    "id": "A-903A",
     "buildingId": "A",
     "floor": 9,
-    "number": "904",
-    "area": 49.1,
+    "number": "903/A",
+    "area": 54.58,
+    "terrace": 8.03,
     "rooms": 1,
-    "price": 86000,
-    "status": "sold",
+    "price": 82500,
+    "status": "available",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -1737,19 +1825,21 @@
     ],
     "panoramaSceneIds": [
       "living",
+      "bedroom",
       "kitchen",
       "bathroom"
     ],
     "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-905",
+    "id": "A-903B",
     "buildingId": "A",
     "floor": 9,
-    "number": "905",
-    "area": 67.3,
-    "rooms": 2,
-    "price": 102000,
+    "number": "903/B",
+    "area": 54.61,
+    "terrace": 7.93,
+    "rooms": 1,
+    "price": 94500,
     "status": "sold",
     "facadeId": null,
     "polygon": null,
@@ -1759,16 +1849,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-906",
+    "id": "A-904",
     "buildingId": "A",
     "floor": 9,
-    "number": "906",
-    "area": 102.6,
-    "rooms": 4,
-    "price": 172500,
+    "number": "904",
+    "area": 51.59,
+    "terrace": 7.51,
+    "rooms": 1,
+    "price": 78000,
     "status": "available",
     "facadeId": null,
     "polygon": null,
@@ -1778,35 +1869,38 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-907",
+    "id": "A-1001A",
     "buildingId": "A",
-    "floor": 9,
-    "number": "907",
-    "area": 57.2,
+    "floor": 10,
+    "number": "1001/A",
+    "area": 53.46,
+    "terrace": 5.93,
     "rooms": 1,
-    "price": 103500,
-    "status": "sold",
+    "price": 88500,
+    "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
       "living",
+      "bedroom",
       "kitchen",
       "bathroom"
     ],
     "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-1001",
+    "id": "A-1001B",
     "buildingId": "A",
     "floor": 10,
-    "number": "1001",
-    "area": 100.3,
-    "rooms": 3,
-    "price": 176000,
-    "status": "sold",
+    "number": "1001/B",
+    "area": 55.42,
+    "terrace": 7.82,
+    "rooms": 1,
+    "price": 90500,
+    "status": "available",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -1832,16 +1926,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-1002",
+    "id": "A-1002A",
     "buildingId": "A",
     "floor": 10,
-    "number": "1002",
-    "area": 76.7,
-    "rooms": 2,
-    "price": 134500,
+    "number": "1002/A",
+    "area": 48.36,
+    "terrace": 5.19,
+    "rooms": 1,
+    "price": 77500,
     "status": "reserved",
     "facadeId": "A-front",
     "polygon": [
@@ -1868,17 +1963,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-1003",
+    "id": "A-1002B",
     "buildingId": "A",
     "floor": 10,
-    "number": "1003",
-    "area": 123.8,
-    "rooms": 4,
-    "price": 201500,
-    "status": "available",
+    "number": "1002/B",
+    "area": 52.02,
+    "terrace": 8.13,
+    "rooms": 1,
+    "price": 93000,
+    "status": "sold",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -1904,17 +2000,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-1004",
+    "id": "A-1003A",
     "buildingId": "A",
     "floor": 10,
-    "number": "1004",
-    "area": 99.6,
-    "rooms": 4,
-    "price": 180500,
-    "status": "available",
+    "number": "1003/A",
+    "area": 54.58,
+    "terrace": 8.03,
+    "rooms": 1,
+    "price": 80000,
+    "status": "sold",
     "facadeId": "A-front",
     "polygon": [
       [
@@ -1940,17 +2037,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-1005",
+    "id": "A-1003B",
     "buildingId": "A",
     "floor": 10,
-    "number": "1005",
-    "area": 84.2,
-    "rooms": 3,
-    "price": 148000,
-    "status": "reserved",
+    "number": "1003/B",
+    "area": 46.67,
+    "terrace": 7.93,
+    "rooms": 1,
+    "price": 76500,
+    "status": "sold",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -1959,34 +2057,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
-  },
-  {
-    "id": "A-1006",
-    "buildingId": "A",
-    "floor": 10,
-    "number": "1006",
-    "area": 57,
-    "rooms": 1,
-    "price": 86000,
-    "status": "sold",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "kitchen",
-      "bathroom"
-    ],
     "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "A-1007",
+    "id": "A-1004",
     "buildingId": "A",
     "floor": 10,
-    "number": "1007",
-    "area": 84.6,
-    "rooms": 3,
-    "price": 135500,
+    "number": "1004",
+    "area": 51.59,
+    "terrace": 7.51,
+    "rooms": 1,
+    "price": 88000,
     "status": "available",
     "facadeId": null,
     "polygon": null,
@@ -1996,17 +2077,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
     "id": "B-101",
     "buildingId": "B",
     "floor": 1,
     "number": "101",
-    "area": 116.1,
-    "rooms": 4,
-    "price": 160500,
-    "status": "sold",
+    "area": 116.61,
+    "terrace": 20.47,
+    "rooms": 3,
+    "price": 162500,
+    "status": "reserved",
     "facadeId": "B-front",
     "polygon": [
       [
@@ -2014,12 +2096,12 @@
         1056
       ],
       [
-        1174,
-        1053
+        1541,
+        1047
       ],
       [
-        1174,
-        1102
+        1541,
+        1108
       ],
       [
         999,
@@ -2032,89 +2114,57 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-3.svg"
   },
   {
-    "id": "B-102",
+    "id": "B-102A",
     "buildingId": "B",
     "floor": 1,
-    "number": "102",
-    "area": 96,
-    "rooms": 3,
-    "price": 130000,
+    "number": "102/A",
+    "area": 47.34,
+    "terrace": 3.93,
+    "rooms": 1,
+    "price": 64000,
     "status": "available",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1182,
-        1053
-      ],
-      [
-        1358,
-        1050
-      ],
-      [
-        1358,
-        1105
-      ],
-      [
-        1182,
-        1102
-      ]
-    ],
+    "facadeId": null,
+    "polygon": null,
     "panoramaSceneIds": [
       "living",
       "bedroom",
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-102B",
+    "buildingId": "B",
+    "floor": 1,
+    "number": "102/B",
+    "area": 40.49,
+    "terrace": 3.47,
+    "rooms": 0,
+    "price": 57000,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
     "id": "B-103",
     "buildingId": "B",
     "floor": 1,
     "number": "103",
-    "area": 106,
-    "rooms": 3,
-    "price": 132500,
+    "area": 51.88,
+    "terrace": 7.52,
+    "rooms": 1,
+    "price": 80000,
     "status": "available",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1366,
-        1050
-      ],
-      [
-        1541,
-        1047
-      ],
-      [
-        1541,
-        1108
-      ],
-      [
-        1366,
-        1105
-      ]
-    ],
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-3.svg"
-  },
-  {
-    "id": "B-104",
-    "buildingId": "B",
-    "floor": 1,
-    "number": "104",
-    "area": 80.9,
-    "rooms": 3,
-    "price": 116500,
-    "status": "sold",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -2123,35 +2173,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "B-105",
+    "id": "B-104A",
     "buildingId": "B",
     "floor": 1,
-    "number": "105",
-    "area": 97.3,
-    "rooms": 3,
-    "price": 123000,
-    "status": "sold",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-3.svg"
-  },
-  {
-    "id": "B-106",
-    "buildingId": "B",
-    "floor": 1,
-    "number": "106",
-    "area": 60,
+    "number": "104/A",
+    "area": 79.04,
+    "terrace": 5.25,
     "rooms": 2,
-    "price": 94500,
+    "price": 125500,
     "status": "available",
     "facadeId": null,
     "polygon": null,
@@ -2164,13 +2196,54 @@
     "floorPlan": "images/floorplans/plan-2.svg"
   },
   {
-    "id": "B-107",
+    "id": "B-104B",
     "buildingId": "B",
     "floor": 1,
-    "number": "107",
-    "area": 47.8,
+    "number": "104/B",
+    "area": 57.77,
+    "terrace": 11.49,
     "rooms": 1,
-    "price": 78000,
+    "price": 70500,
+    "status": "reserved",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-105",
+    "buildingId": "B",
+    "floor": 1,
+    "number": "105",
+    "area": 54.79,
+    "terrace": 10.76,
+    "rooms": 1,
+    "price": 69500,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-106",
+    "buildingId": "B",
+    "floor": 1,
+    "number": "106",
+    "area": 35.9,
+    "terrace": 7.25,
+    "rooms": 0,
+    "price": 47000,
     "status": "available",
     "facadeId": null,
     "polygon": null,
@@ -2186,10 +2259,11 @@
     "buildingId": "B",
     "floor": 2,
     "number": "201",
-    "area": 69.4,
-    "rooms": 2,
-    "price": 102000,
-    "status": "sold",
+    "area": 108.05,
+    "terrace": 11.9,
+    "rooms": 3,
+    "price": 170500,
+    "status": "available",
     "facadeId": "B-front",
     "polygon": [
       [
@@ -2197,12 +2271,12 @@
         977
       ],
       [
-        1174,
-        963
+        1541,
+        936
       ],
       [
-        1174,
-        1045
+        1541,
+        1039
       ],
       [
         999,
@@ -2215,34 +2289,173 @@
       "kitchen",
       "bathroom"
     ],
+    "floorPlan": "images/floorplans/plan-3.svg"
+  },
+  {
+    "id": "B-202A",
+    "buildingId": "B",
+    "floor": 2,
+    "number": "202/A",
+    "area": 47.21,
+    "terrace": 3.8,
+    "rooms": 1,
+    "price": 62000,
+    "status": "reserved",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-202B",
+    "buildingId": "B",
+    "floor": 2,
+    "number": "202/B",
+    "area": 40.81,
+    "terrace": 3.79,
+    "rooms": 0,
+    "price": 61500,
+    "status": "sold",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-203",
+    "buildingId": "B",
+    "floor": 2,
+    "number": "203",
+    "area": 51.8,
+    "terrace": 7.44,
+    "rooms": 1,
+    "price": 74500,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-204A",
+    "buildingId": "B",
+    "floor": 2,
+    "number": "204/A",
+    "area": 78.72,
+    "terrace": 4.96,
+    "rooms": 2,
+    "price": 117000,
+    "status": "sold",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
     "floorPlan": "images/floorplans/plan-2.svg"
   },
   {
-    "id": "B-202",
+    "id": "B-204B",
     "buildingId": "B",
     "floor": 2,
-    "number": "202",
-    "area": 89.5,
+    "number": "204/B",
+    "area": 54,
+    "terrace": 7.72,
+    "rooms": 1,
+    "price": 73500,
+    "status": "sold",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-205",
+    "buildingId": "B",
+    "floor": 2,
+    "number": "205",
+    "area": 51.36,
+    "terrace": 7.33,
+    "rooms": 1,
+    "price": 69000,
+    "status": "sold",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-206",
+    "buildingId": "B",
+    "floor": 2,
+    "number": "206",
+    "area": 32.43,
+    "terrace": 3.56,
+    "rooms": 0,
+    "price": 53500,
+    "status": "reserved",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-301",
+    "buildingId": "B",
+    "floor": 3,
+    "number": "301",
+    "area": 108.05,
+    "terrace": 11.9,
     "rooms": 3,
-    "price": 120000,
+    "price": 147000,
     "status": "sold",
     "facadeId": "B-front",
     "polygon": [
       [
-        1182,
-        963
+        999,
+        888
       ],
       [
-        1358,
-        949
+        1541,
+        839
       ],
       [
-        1358,
-        1042
+        1541,
+        928
       ],
       [
-        1182,
-        1045
+        999,
+        969
       ]
     ],
     "panoramaSceneIds": [
@@ -2254,85 +2467,14 @@
     "floorPlan": "images/floorplans/plan-3.svg"
   },
   {
-    "id": "B-203",
+    "id": "B-302A",
     "buildingId": "B",
-    "floor": 2,
-    "number": "203",
-    "area": 61.8,
-    "rooms": 2,
-    "price": 81000,
-    "status": "reserved",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1366,
-        949
-      ],
-      [
-        1541,
-        936
-      ],
-      [
-        1541,
-        1039
-      ],
-      [
-        1366,
-        1042
-      ]
-    ],
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-2.svg"
-  },
-  {
-    "id": "B-204",
-    "buildingId": "B",
-    "floor": 2,
-    "number": "204",
-    "area": 57.5,
+    "floor": 3,
+    "number": "302/A",
+    "area": 47.21,
+    "terrace": 3.8,
     "rooms": 1,
-    "price": 88000,
-    "status": "available",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-1.svg"
-  },
-  {
-    "id": "B-205",
-    "buildingId": "B",
-    "floor": 2,
-    "number": "205",
-    "area": 61.7,
-    "rooms": 1,
-    "price": 95500,
-    "status": "reserved",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-1.svg"
-  },
-  {
-    "id": "B-206",
-    "buildingId": "B",
-    "floor": 2,
-    "number": "206",
-    "area": 65.1,
-    "rooms": 2,
-    "price": 108500,
+    "price": 70000,
     "status": "available",
     "facadeId": null,
     "polygon": null,
@@ -2342,90 +2484,20 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "B-207",
+    "id": "B-302B",
     "buildingId": "B",
-    "floor": 2,
-    "number": "207",
-    "area": 104.4,
-    "rooms": 4,
-    "price": 157500,
+    "floor": 3,
+    "number": "302/B",
+    "area": 40.81,
+    "terrace": 3.79,
+    "rooms": 0,
+    "price": 56000,
     "status": "sold",
     "facadeId": null,
     "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-4.svg"
-  },
-  {
-    "id": "B-301",
-    "buildingId": "B",
-    "floor": 3,
-    "number": "301",
-    "area": 53.9,
-    "rooms": 1,
-    "price": 84500,
-    "status": "available",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        999,
-        888
-      ],
-      [
-        1174,
-        872
-      ],
-      [
-        1174,
-        955
-      ],
-      [
-        999,
-        969
-      ]
-    ],
-    "panoramaSceneIds": [
-      "living",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-1.svg"
-  },
-  {
-    "id": "B-302",
-    "buildingId": "B",
-    "floor": 3,
-    "number": "302",
-    "area": 50.3,
-    "rooms": 1,
-    "price": 75500,
-    "status": "available",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1182,
-        872
-      ],
-      [
-        1358,
-        856
-      ],
-      [
-        1358,
-        941
-      ],
-      [
-        1182,
-        955
-      ]
-    ],
     "panoramaSceneIds": [
       "living",
       "kitchen",
@@ -2438,62 +2510,10 @@
     "buildingId": "B",
     "floor": 3,
     "number": "303",
-    "area": 61.3,
+    "area": 51.8,
+    "terrace": 7.44,
     "rooms": 1,
-    "price": 87500,
-    "status": "reserved",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1366,
-        855
-      ],
-      [
-        1541,
-        839
-      ],
-      [
-        1541,
-        928
-      ],
-      [
-        1366,
-        941
-      ]
-    ],
-    "panoramaSceneIds": [
-      "living",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-1.svg"
-  },
-  {
-    "id": "B-304",
-    "buildingId": "B",
-    "floor": 3,
-    "number": "304",
-    "area": 49.4,
-    "rooms": 1,
-    "price": 72000,
-    "status": "sold",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-1.svg"
-  },
-  {
-    "id": "B-305",
-    "buildingId": "B",
-    "floor": 3,
-    "number": "305",
-    "area": 113.5,
-    "rooms": 4,
-    "price": 187500,
+    "price": 65000,
     "status": "available",
     "facadeId": null,
     "polygon": null,
@@ -2503,36 +2523,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "B-306",
+    "id": "B-304A",
     "buildingId": "B",
     "floor": 3,
-    "number": "306",
-    "area": 95.6,
-    "rooms": 3,
-    "price": 149000,
-    "status": "sold",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-3.svg"
-  },
-  {
-    "id": "B-307",
-    "buildingId": "B",
-    "floor": 3,
-    "number": "307",
-    "area": 65.2,
+    "number": "304/A",
+    "area": 78.72,
+    "terrace": 4.96,
     "rooms": 2,
-    "price": 90500,
-    "status": "sold",
+    "price": 112500,
+    "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -2544,14 +2546,74 @@
     "floorPlan": "images/floorplans/plan-2.svg"
   },
   {
+    "id": "B-304B",
+    "buildingId": "B",
+    "floor": 3,
+    "number": "304/B",
+    "area": 54,
+    "terrace": 7.72,
+    "rooms": 1,
+    "price": 84500,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-305A",
+    "buildingId": "B",
+    "floor": 3,
+    "number": "305/A",
+    "area": 51.36,
+    "terrace": 7.33,
+    "rooms": 1,
+    "price": 84000,
+    "status": "sold",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-305B",
+    "buildingId": "B",
+    "floor": 3,
+    "number": "305/B",
+    "area": 32.43,
+    "terrace": 3.56,
+    "rooms": 0,
+    "price": 40500,
+    "status": "reserved",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
     "id": "B-401",
     "buildingId": "B",
     "floor": 4,
     "number": "401",
-    "area": 88.9,
+    "area": 108.05,
+    "terrace": 11.9,
     "rooms": 3,
-    "price": 128500,
-    "status": "sold",
+    "price": 161500,
+    "status": "available",
     "facadeId": "B-front",
     "polygon": [
       [
@@ -2559,12 +2621,12 @@
         801
       ],
       [
-        1174,
-        780
+        1541,
+        736
       ],
       [
-        1174,
-        864
+        1541,
+        831
       ],
       [
         999,
@@ -2580,124 +2642,35 @@
     "floorPlan": "images/floorplans/plan-3.svg"
   },
   {
-    "id": "B-402",
+    "id": "B-402A",
     "buildingId": "B",
     "floor": 4,
-    "number": "402",
-    "area": 128.4,
-    "rooms": 4,
-    "price": 206000,
-    "status": "reserved",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1182,
-        779
-      ],
-      [
-        1358,
-        758
-      ],
-      [
-        1358,
-        848
-      ],
-      [
-        1182,
-        864
-      ]
-    ],
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-4.svg"
-  },
-  {
-    "id": "B-403",
-    "buildingId": "B",
-    "floor": 4,
-    "number": "403",
-    "area": 72.6,
-    "rooms": 2,
-    "price": 98500,
-    "status": "available",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1366,
-        757
-      ],
-      [
-        1541,
-        736
-      ],
-      [
-        1541,
-        831
-      ],
-      [
-        1366,
-        847
-      ]
-    ],
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-2.svg"
-  },
-  {
-    "id": "B-404",
-    "buildingId": "B",
-    "floor": 4,
-    "number": "404",
-    "area": 63.9,
-    "rooms": 2,
-    "price": 86000,
-    "status": "available",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-2.svg"
-  },
-  {
-    "id": "B-405",
-    "buildingId": "B",
-    "floor": 4,
-    "number": "405",
-    "area": 81.9,
-    "rooms": 3,
-    "price": 123000,
-    "status": "sold",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-3.svg"
-  },
-  {
-    "id": "B-406",
-    "buildingId": "B",
-    "floor": 4,
-    "number": "406",
-    "area": 53.4,
+    "number": "402/A",
+    "area": 47.21,
+    "terrace": 3.8,
     "rooms": 1,
-    "price": 79500,
+    "price": 72000,
     "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-402B",
+    "buildingId": "B",
+    "floor": 4,
+    "number": "402/B",
+    "area": 40.81,
+    "terrace": 3.79,
+    "rooms": 0,
+    "price": 63000,
+    "status": "sold",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -2708,14 +2681,95 @@
     "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "B-407",
+    "id": "B-403",
     "buildingId": "B",
     "floor": 4,
-    "number": "407",
-    "area": 56.8,
+    "number": "403",
+    "area": 51.8,
+    "terrace": 7.44,
     "rooms": 1,
-    "price": 76500,
+    "price": 87000,
     "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-404A",
+    "buildingId": "B",
+    "floor": 4,
+    "number": "404/A",
+    "area": 78.72,
+    "terrace": 4.96,
+    "rooms": 2,
+    "price": 128500,
+    "status": "reserved",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-2.svg"
+  },
+  {
+    "id": "B-404B",
+    "buildingId": "B",
+    "floor": 4,
+    "number": "404/B",
+    "area": 54,
+    "terrace": 7.72,
+    "rooms": 1,
+    "price": 77500,
+    "status": "sold",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-405A",
+    "buildingId": "B",
+    "floor": 4,
+    "number": "405/A",
+    "area": 51.36,
+    "terrace": 7.33,
+    "rooms": 1,
+    "price": 80500,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-405B",
+    "buildingId": "B",
+    "floor": 4,
+    "number": "405/B",
+    "area": 32.43,
+    "terrace": 3.56,
+    "rooms": 0,
+    "price": 45500,
+    "status": "sold",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -2730,10 +2784,11 @@
     "buildingId": "B",
     "floor": 5,
     "number": "501",
-    "area": 61,
-    "rooms": 2,
-    "price": 102500,
-    "status": "available",
+    "area": 108.05,
+    "terrace": 11.9,
+    "rooms": 3,
+    "price": 165500,
+    "status": "sold",
     "facadeId": "B-front",
     "polygon": [
       [
@@ -2741,12 +2796,12 @@
         719
       ],
       [
-        1174,
-        693
+        1541,
+        637
       ],
       [
-        1174,
-        772
+        1541,
+        728
       ],
       [
         999,
@@ -2759,88 +2814,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-3.svg"
   },
   {
-    "id": "B-502",
+    "id": "B-502A",
     "buildingId": "B",
     "floor": 5,
-    "number": "502",
-    "area": 98.1,
-    "rooms": 4,
-    "price": 142000,
-    "status": "sold",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1182,
-        692
-      ],
-      [
-        1358,
-        665
-      ],
-      [
-        1358,
-        750
-      ],
-      [
-        1182,
-        771
-      ]
-    ],
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-4.svg"
-  },
-  {
-    "id": "B-503",
-    "buildingId": "B",
-    "floor": 5,
-    "number": "503",
-    "area": 52.4,
+    "number": "502/A",
+    "area": 47.21,
+    "terrace": 3.8,
     "rooms": 1,
-    "price": 90000,
-    "status": "sold",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1366,
-        664
-      ],
-      [
-        1541,
-        637
-      ],
-      [
-        1541,
-        728
-      ],
-      [
-        1366,
-        749
-      ]
-    ],
-    "panoramaSceneIds": [
-      "living",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-1.svg"
-  },
-  {
-    "id": "B-504",
-    "buildingId": "B",
-    "floor": 5,
-    "number": "504",
-    "area": 79.3,
-    "rooms": 2,
-    "price": 119000,
-    "status": "reserved",
+    "price": 75000,
+    "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -2849,16 +2834,56 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-2.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "B-505",
+    "id": "B-502B",
     "buildingId": "B",
     "floor": 5,
-    "number": "505",
-    "area": 77.2,
+    "number": "502/B",
+    "area": 40.81,
+    "terrace": 3.79,
+    "rooms": 0,
+    "price": 69000,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-503",
+    "buildingId": "B",
+    "floor": 5,
+    "number": "503",
+    "area": 51.8,
+    "terrace": 7.44,
+    "rooms": 1,
+    "price": 66500,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-504A",
+    "buildingId": "B",
+    "floor": 5,
+    "number": "504/A",
+    "area": 78.72,
+    "terrace": 4.96,
     "rooms": 2,
-    "price": 111500,
+    "price": 120500,
     "status": "available",
     "facadeId": null,
     "polygon": null,
@@ -2871,14 +2896,55 @@
     "floorPlan": "images/floorplans/plan-2.svg"
   },
   {
-    "id": "B-506",
+    "id": "B-504B",
     "buildingId": "B",
     "floor": 5,
-    "number": "506",
-    "area": 57.9,
+    "number": "504/B",
+    "area": 54,
+    "terrace": 7.72,
     "rooms": 1,
-    "price": 86000,
-    "status": "sold",
+    "price": 84000,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-505A",
+    "buildingId": "B",
+    "floor": 5,
+    "number": "505/A",
+    "area": 51.36,
+    "terrace": 7.33,
+    "rooms": 1,
+    "price": 88500,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-505B",
+    "buildingId": "B",
+    "floor": 5,
+    "number": "505/B",
+    "area": 32.43,
+    "terrace": 3.56,
+    "rooms": 0,
+    "price": 47000,
+    "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -2889,33 +2955,15 @@
     "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "B-507",
-    "buildingId": "B",
-    "floor": 5,
-    "number": "507",
-    "area": 108.5,
-    "rooms": 4,
-    "price": 163500,
-    "status": "reserved",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-4.svg"
-  },
-  {
     "id": "B-601",
     "buildingId": "B",
     "floor": 6,
     "number": "601",
-    "area": 116.4,
-    "rooms": 4,
-    "price": 165000,
-    "status": "sold",
+    "area": 108.05,
+    "terrace": 11.9,
+    "rooms": 3,
+    "price": 172000,
+    "status": "reserved",
     "facadeId": "B-front",
     "polygon": [
       [
@@ -2923,12 +2971,12 @@
         639
       ],
       [
-        1174,
-        604
+        1541,
+        532
       ],
       [
-        1174,
-        685
+        1541,
+        629
       ],
       [
         999,
@@ -2941,88 +2989,56 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-3.svg"
   },
   {
-    "id": "B-602",
+    "id": "B-602A",
     "buildingId": "B",
     "floor": 6,
-    "number": "602",
-    "area": 102.3,
-    "rooms": 4,
-    "price": 144000,
+    "number": "602/A",
+    "area": 47.21,
+    "terrace": 3.8,
+    "rooms": 1,
+    "price": 76000,
     "status": "available",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1182,
-        603
-      ],
-      [
-        1358,
-        568
-      ],
-      [
-        1358,
-        657
-      ],
-      [
-        1182,
-        684
-      ]
-    ],
+    "facadeId": null,
+    "polygon": null,
     "panoramaSceneIds": [
       "living",
       "bedroom",
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-602B",
+    "buildingId": "B",
+    "floor": 6,
+    "number": "602/B",
+    "area": 40.81,
+    "terrace": 3.79,
+    "rooms": 0,
+    "price": 67000,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
     "id": "B-603",
     "buildingId": "B",
     "floor": 6,
     "number": "603",
-    "area": 73.8,
-    "rooms": 2,
-    "price": 127500,
-    "status": "available",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1366,
-        567
-      ],
-      [
-        1541,
-        532
-      ],
-      [
-        1541,
-        629
-      ],
-      [
-        1366,
-        656
-      ]
-    ],
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-2.svg"
-  },
-  {
-    "id": "B-604",
-    "buildingId": "B",
-    "floor": 6,
-    "number": "604",
-    "area": 127.7,
-    "rooms": 4,
-    "price": 178500,
+    "area": 51.8,
+    "terrace": 7.44,
+    "rooms": 1,
+    "price": 69500,
     "status": "sold",
     "facadeId": null,
     "polygon": null,
@@ -3032,17 +3048,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "B-605",
+    "id": "B-604A",
     "buildingId": "B",
     "floor": 6,
-    "number": "605",
-    "area": 74.5,
+    "number": "604/A",
+    "area": 78.72,
+    "terrace": 4.96,
     "rooms": 2,
-    "price": 122500,
-    "status": "available",
+    "price": 113500,
+    "status": "reserved",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -3054,14 +3071,15 @@
     "floorPlan": "images/floorplans/plan-2.svg"
   },
   {
-    "id": "B-606",
+    "id": "B-604B",
     "buildingId": "B",
     "floor": 6,
-    "number": "606",
-    "area": 84.1,
-    "rooms": 3,
-    "price": 129500,
-    "status": "reserved",
+    "number": "604/B",
+    "area": 54,
+    "terrace": 7.72,
+    "rooms": 1,
+    "price": 94500,
+    "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -3070,17 +3088,18 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "B-607",
+    "id": "B-605A",
     "buildingId": "B",
     "floor": 6,
-    "number": "607",
-    "area": 127.7,
-    "rooms": 4,
-    "price": 190000,
-    "status": "reserved",
+    "number": "605/A",
+    "area": 51.36,
+    "terrace": 7.33,
+    "rooms": 1,
+    "price": 82500,
+    "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -3089,17 +3108,37 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-605B",
+    "buildingId": "B",
+    "floor": 6,
+    "number": "605/B",
+    "area": 32.43,
+    "terrace": 3.56,
+    "rooms": 0,
+    "price": 56000,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
     "id": "B-701",
     "buildingId": "B",
     "floor": 7,
     "number": "701",
-    "area": 100.7,
+    "area": 108.05,
+    "terrace": 11.9,
     "rooms": 3,
-    "price": 173500,
-    "status": "reserved",
+    "price": 152000,
+    "status": "sold",
     "facadeId": "B-front",
     "polygon": [
       [
@@ -3107,12 +3146,12 @@
         550
       ],
       [
-        1174,
-        513
+        1541,
+        435
       ],
       [
-        1174,
-        596
+        1541,
+        524
       ],
       [
         999,
@@ -3128,120 +3167,113 @@
     "floorPlan": "images/floorplans/plan-3.svg"
   },
   {
-    "id": "B-702",
+    "id": "B-702A",
     "buildingId": "B",
     "floor": 7,
-    "number": "702",
-    "area": 119.1,
-    "rooms": 4,
-    "price": 202000,
-    "status": "reserved",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1182,
-        512
-      ],
-      [
-        1358,
-        474
-      ],
-      [
-        1358,
-        560
-      ],
-      [
-        1182,
-        595
-      ]
-    ],
+    "number": "702/A",
+    "area": 47.21,
+    "terrace": 3.8,
+    "rooms": 1,
+    "price": 80500,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
     "panoramaSceneIds": [
       "living",
       "bedroom",
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-702B",
+    "buildingId": "B",
+    "floor": 7,
+    "number": "702/B",
+    "area": 40.81,
+    "terrace": 3.79,
+    "rooms": 0,
+    "price": 61500,
+    "status": "sold",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
     "id": "B-703",
     "buildingId": "B",
     "floor": 7,
     "number": "703",
-    "area": 49.2,
+    "area": 51.8,
+    "terrace": 7.44,
     "rooms": 1,
-    "price": 74500,
-    "status": "reserved",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1366,
-        473
-      ],
-      [
-        1541,
-        435
-      ],
-      [
-        1541,
-        524
-      ],
-      [
-        1366,
-        559
-      ]
-    ],
-    "panoramaSceneIds": [
-      "living",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-1.svg"
-  },
-  {
-    "id": "B-704",
-    "buildingId": "B",
-    "floor": 7,
-    "number": "704",
-    "area": 45,
-    "rooms": 1,
-    "price": 60000,
+    "price": 76500,
     "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
       "living",
+      "bedroom",
       "kitchen",
       "bathroom"
     ],
     "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "B-705",
+    "id": "B-704A",
     "buildingId": "B",
     "floor": 7,
-    "number": "705",
-    "area": 47.2,
-    "rooms": 1,
-    "price": 71500,
-    "status": "reserved",
+    "number": "704/A",
+    "area": 78.72,
+    "terrace": 4.96,
+    "rooms": 2,
+    "price": 139500,
+    "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
       "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-2.svg"
+  },
+  {
+    "id": "B-704B",
+    "buildingId": "B",
+    "floor": 7,
+    "number": "704/B",
+    "area": 54,
+    "terrace": 7.72,
+    "rooms": 1,
+    "price": 88500,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
       "kitchen",
       "bathroom"
     ],
     "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "B-706",
+    "id": "B-705A",
     "buildingId": "B",
     "floor": 7,
-    "number": "706",
-    "area": 110.3,
-    "rooms": 4,
-    "price": 175000,
+    "number": "705/A",
+    "area": 51.36,
+    "terrace": 7.33,
+    "rooms": 1,
+    "price": 71500,
     "status": "sold",
     "facadeId": null,
     "polygon": null,
@@ -3251,35 +3283,36 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "B-707",
+    "id": "B-705B",
     "buildingId": "B",
     "floor": 7,
-    "number": "707",
-    "area": 83.5,
-    "rooms": 3,
-    "price": 131500,
-    "status": "available",
+    "number": "705/B",
+    "area": 32.43,
+    "terrace": 3.56,
+    "rooms": 0,
+    "price": 57500,
+    "status": "sold",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
       "living",
-      "bedroom",
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
     "id": "B-801",
     "buildingId": "B",
     "floor": 8,
     "number": "801",
-    "area": 92.5,
+    "area": 108.05,
+    "terrace": 11.9,
     "rooms": 3,
-    "price": 130000,
+    "price": 175000,
     "status": "sold",
     "facadeId": "B-front",
     "polygon": [
@@ -3288,12 +3321,12 @@
         470
       ],
       [
-        1174,
-        425
+        1541,
+        330
       ],
       [
-        1174,
-        505
+        1541,
+        427
       ],
       [
         999,
@@ -3309,86 +3342,15 @@
     "floorPlan": "images/floorplans/plan-3.svg"
   },
   {
-    "id": "B-802",
+    "id": "B-802A",
     "buildingId": "B",
     "floor": 8,
-    "number": "802",
-    "area": 101.6,
-    "rooms": 3,
-    "price": 152000,
-    "status": "available",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1182,
-        423
-      ],
-      [
-        1358,
-        378
-      ],
-      [
-        1358,
-        466
-      ],
-      [
-        1182,
-        504
-      ]
-    ],
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-3.svg"
-  },
-  {
-    "id": "B-803",
-    "buildingId": "B",
-    "floor": 8,
-    "number": "803",
-    "area": 117.2,
-    "rooms": 4,
-    "price": 170500,
-    "status": "available",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1366,
-        376
-      ],
-      [
-        1541,
-        330
-      ],
-      [
-        1541,
-        427
-      ],
-      [
-        1366,
-        465
-      ]
-    ],
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-4.svg"
-  },
-  {
-    "id": "B-804",
-    "buildingId": "B",
-    "floor": 8,
-    "number": "804",
-    "area": 83.7,
-    "rooms": 3,
-    "price": 136000,
-    "status": "reserved",
+    "number": "802/A",
+    "area": 47.21,
+    "terrace": 3.8,
+    "rooms": 1,
+    "price": 81000,
+    "status": "sold",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -3397,17 +3359,57 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "B-805",
+    "id": "B-802B",
     "buildingId": "B",
     "floor": 8,
-    "number": "805",
-    "area": 78.6,
-    "rooms": 2,
-    "price": 132000,
+    "number": "802/B",
+    "area": 40.81,
+    "terrace": 3.79,
+    "rooms": 0,
+    "price": 59500,
     "status": "reserved",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-803",
+    "buildingId": "B",
+    "floor": 8,
+    "number": "803",
+    "area": 51.8,
+    "terrace": 7.44,
+    "rooms": 1,
+    "price": 88500,
+    "status": "sold",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-804A",
+    "buildingId": "B",
+    "floor": 8,
+    "number": "804/A",
+    "area": 78.72,
+    "terrace": 4.96,
+    "rooms": 2,
+    "price": 138000,
+    "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -3419,13 +3421,34 @@
     "floorPlan": "images/floorplans/plan-2.svg"
   },
   {
-    "id": "B-806",
+    "id": "B-804B",
     "buildingId": "B",
     "floor": 8,
-    "number": "806",
-    "area": 119.8,
-    "rooms": 4,
-    "price": 165000,
+    "number": "804/B",
+    "area": 54,
+    "terrace": 7.72,
+    "rooms": 1,
+    "price": 85500,
+    "status": "sold",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-805A",
+    "buildingId": "B",
+    "floor": 8,
+    "number": "805/A",
+    "area": 51.36,
+    "terrace": 7.33,
+    "rooms": 1,
+    "price": 89500,
     "status": "available",
     "facadeId": null,
     "polygon": null,
@@ -3435,36 +3458,37 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "B-807",
+    "id": "B-805B",
     "buildingId": "B",
     "floor": 8,
-    "number": "807",
-    "area": 100.2,
-    "rooms": 3,
-    "price": 172500,
-    "status": "sold",
+    "number": "805/B",
+    "area": 32.43,
+    "terrace": 3.56,
+    "rooms": 0,
+    "price": 57500,
+    "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
       "living",
-      "bedroom",
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
     "id": "B-901",
     "buildingId": "B",
     "floor": 9,
     "number": "901",
-    "area": 96.4,
+    "area": 108.05,
+    "terrace": 11.9,
     "rooms": 3,
-    "price": 136000,
-    "status": "sold",
+    "price": 182000,
+    "status": "reserved",
     "facadeId": "B-front",
     "polygon": [
       [
@@ -3472,12 +3496,12 @@
         388
       ],
       [
-        1174,
-        338
+        1541,
+        232
       ],
       [
-        1174,
-        417
+        1541,
+        322
       ],
       [
         999,
@@ -3493,103 +3517,53 @@
     "floorPlan": "images/floorplans/plan-3.svg"
   },
   {
-    "id": "B-902",
+    "id": "B-902A",
     "buildingId": "B",
     "floor": 9,
-    "number": "902",
-    "area": 84.7,
-    "rooms": 3,
-    "price": 117000,
+    "number": "902/A",
+    "area": 47.21,
+    "terrace": 3.8,
+    "rooms": 1,
+    "price": 82000,
     "status": "available",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1182,
-        335
-      ],
-      [
-        1358,
-        285
-      ],
-      [
-        1358,
-        370
-      ],
-      [
-        1182,
-        415
-      ]
-    ],
+    "facadeId": null,
+    "polygon": null,
     "panoramaSceneIds": [
       "living",
       "bedroom",
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-902B",
+    "buildingId": "B",
+    "floor": 9,
+    "number": "902/B",
+    "area": 40.81,
+    "terrace": 3.79,
+    "rooms": 0,
+    "price": 58000,
+    "status": "sold",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
     "id": "B-903",
     "buildingId": "B",
     "floor": 9,
     "number": "903",
-    "area": 50.1,
+    "area": 51.8,
+    "terrace": 7.44,
     "rooms": 1,
-    "price": 71000,
-    "status": "available",
-    "facadeId": "B-front",
-    "polygon": [
-      [
-        1366,
-        283
-      ],
-      [
-        1541,
-        232
-      ],
-      [
-        1541,
-        322
-      ],
-      [
-        1366,
-        368
-      ]
-    ],
-    "panoramaSceneIds": [
-      "living",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-1.svg"
-  },
-  {
-    "id": "B-904",
-    "buildingId": "B",
-    "floor": 9,
-    "number": "904",
-    "area": 97.4,
-    "rooms": 3,
-    "price": 159000,
-    "status": "reserved",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-3.svg"
-  },
-  {
-    "id": "B-905",
-    "buildingId": "B",
-    "floor": 9,
-    "number": "905",
-    "area": 82.6,
-    "rooms": 3,
-    "price": 125000,
+    "price": 77000,
     "status": "sold",
     "facadeId": null,
     "polygon": null,
@@ -3599,35 +3573,78 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-3.svg"
+    "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "B-906",
+    "id": "B-904A",
     "buildingId": "B",
     "floor": 9,
-    "number": "906",
-    "area": 59.7,
-    "rooms": 1,
-    "price": 101500,
-    "status": "sold",
+    "number": "904/A",
+    "area": 78.72,
+    "terrace": 4.96,
+    "rooms": 2,
+    "price": 132500,
+    "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
       "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-2.svg"
+  },
+  {
+    "id": "B-904B",
+    "buildingId": "B",
+    "floor": 9,
+    "number": "904/B",
+    "area": 54,
+    "terrace": 7.72,
+    "rooms": 1,
+    "price": 85000,
+    "status": "available",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
       "kitchen",
       "bathroom"
     ],
     "floorPlan": "images/floorplans/plan-1.svg"
   },
   {
-    "id": "B-907",
+    "id": "B-905A",
     "buildingId": "B",
     "floor": 9,
-    "number": "907",
-    "area": 45.1,
+    "number": "905/A",
+    "area": 51.36,
+    "terrace": 7.33,
     "rooms": 1,
-    "price": 67500,
-    "status": "available",
+    "price": 89500,
+    "status": "sold",
+    "facadeId": null,
+    "polygon": null,
+    "panoramaSceneIds": [
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom"
+    ],
+    "floorPlan": "images/floorplans/plan-1.svg"
+  },
+  {
+    "id": "B-905B",
+    "buildingId": "B",
+    "floor": 9,
+    "number": "905/B",
+    "area": 32.43,
+    "terrace": 3.56,
+    "rooms": 0,
+    "price": 50500,
+    "status": "sold",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -3642,10 +3659,11 @@
     "buildingId": "B",
     "floor": 10,
     "number": "1001",
-    "area": 109.4,
-    "rooms": 4,
-    "price": 172500,
-    "status": "sold",
+    "area": 218.43,
+    "terrace": 11.84,
+    "rooms": 3,
+    "price": 376500,
+    "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -3654,16 +3672,17 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
+    "floorPlan": "images/floorplans/plan-3.svg"
   },
   {
     "id": "B-1002",
     "buildingId": "B",
     "floor": 10,
     "number": "1002",
-    "area": 100.1,
+    "area": 166.46,
+    "terrace": 29.35,
     "rooms": 3,
-    "price": 141000,
+    "price": 257500,
     "status": "sold",
     "facadeId": null,
     "polygon": null,
@@ -3680,10 +3699,11 @@
     "buildingId": "B",
     "floor": 10,
     "number": "1003",
-    "area": 99.5,
+    "area": 131.6,
+    "terrace": 27.58,
     "rooms": 3,
-    "price": 174500,
-    "status": "reserved",
+    "price": 220000,
+    "status": "available",
     "facadeId": null,
     "polygon": null,
     "panoramaSceneIds": [
@@ -3699,9 +3719,10 @@
     "buildingId": "B",
     "floor": 10,
     "number": "1004",
-    "area": 107.3,
-    "rooms": 4,
-    "price": 175000,
+    "area": 72.64,
+    "terrace": 4.21,
+    "rooms": 2,
+    "price": 104500,
     "status": "reserved",
     "facadeId": null,
     "polygon": null,
@@ -3711,63 +3732,6 @@
       "kitchen",
       "bathroom"
     ],
-    "floorPlan": "images/floorplans/plan-4.svg"
-  },
-  {
-    "id": "B-1005",
-    "buildingId": "B",
-    "floor": 10,
-    "number": "1005",
-    "area": 78.8,
-    "rooms": 3,
-    "price": 115500,
-    "status": "sold",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-3.svg"
-  },
-  {
-    "id": "B-1006",
-    "buildingId": "B",
-    "floor": 10,
-    "number": "1006",
-    "area": 79,
-    "rooms": 2,
-    "price": 118500,
-    "status": "available",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
     "floorPlan": "images/floorplans/plan-2.svg"
-  },
-  {
-    "id": "B-1007",
-    "buildingId": "B",
-    "floor": 10,
-    "number": "1007",
-    "area": 100.4,
-    "rooms": 4,
-    "price": 164500,
-    "status": "available",
-    "facadeId": null,
-    "polygon": null,
-    "panoramaSceneIds": [
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom"
-    ],
-    "floorPlan": "images/floorplans/plan-4.svg"
   }
 ]

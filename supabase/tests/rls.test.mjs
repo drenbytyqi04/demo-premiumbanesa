@@ -27,11 +27,12 @@ await db.exec(`
 for (let i = 0; i < 2; i++) {
   await db.exec(read('migrations/0001_init.sql'))
   await db.exec(read('migrations/0002_hardening_inquiries.sql'))
+  await db.exec(read('migrations/0003_plan_apartments.sql'))
   await db.exec(read('seed.sql'))
 }
 ok(true, 'migrations + seed run twice (re-runnable)')
 const n = (await db.query('select count(*)::int n, count(*) filter (where building_id = $1)::int a from public.apartments', ['A'])).rows[0]
-ok(n.n === 140 && n.a === 70, `seed: ${n.n} apartments, ${n.a} in wing A`)
+ok(n.n === 146 && n.a === 70, `seed: ${n.n} apartments, ${n.a} in wing A`)
 await db.exec(`insert into public.admins values ('${ADMIN}')`)
 
 async function as(role, sub, sql, params) {
@@ -47,24 +48,24 @@ async function as(role, sub, sql, params) {
 const denied = (r) => !!r.error || r.rows.length === 0
 
 let r = await as('anon', null, 'select count(*)::int n from public.apartments')
-ok(r.rows?.[0].n === 140, 'visitor can read apartments')
-ok(denied(await as('anon', null, `update public.apartments set status='sold' where id='A-101' returning id`)), 'visitor cannot update apartments')
-ok(denied(await as('anon', null, `delete from public.apartments where id='A-101' returning id`)), 'visitor cannot delete apartments')
+ok(r.rows?.[0].n === 146, 'visitor can read apartments')
+ok(denied(await as('anon', null, `update public.apartments set status='sold' where id='A-104' returning id`)), 'visitor cannot update apartments')
+ok(denied(await as('anon', null, `delete from public.apartments where id='A-104' returning id`)), 'visitor cannot delete apartments')
 ok(!!(await as('anon', null, `insert into public.admins values ('${USER}')`)).error, 'visitor cannot add admins')
-ok(denied(await as('authenticated', USER, `update public.apartments set price=1 where id='A-101' returning id`)), 'signed-in non-admin cannot update')
+ok(denied(await as('authenticated', USER, `update public.apartments set price=1 where id='A-104' returning id`)), 'signed-in non-admin cannot update')
 ok(!!(await as('authenticated', USER, `insert into public.admins values ('${USER}')`)).error, 'signed-in non-admin cannot add self to admins')
 r = await as('authenticated', USER, 'select count(*)::int n from public.admins')
 ok(r.rows?.[0].n === 0, 'non-admin cannot list admins')
 
-r = await as('authenticated', ADMIN, `update public.apartments set status='reserved', price=99000 where id='A-101' returning status, price`)
+r = await as('authenticated', ADMIN, `update public.apartments set status='reserved', price=99000 where id='A-104' returning status, price`)
 ok(r.rows?.[0]?.status === 'reserved' && r.rows[0].price === 99000, 'admin can update status and price')
-ok(!!(await as('authenticated', ADMIN, `update public.apartments set number='X' where id='A-101' returning id`)).error, 'admin cannot change other columns (number)')
-ok(!!(await as('authenticated', ADMIN, `update public.apartments set area=-5 where id='A-101' returning id`)).error, 'check constraint rejects area <= 0')
-ok(!!(await as('authenticated', ADMIN, `update public.apartments set rooms=7 where id='A-101' returning id`)).error, 'check constraint rejects unsupported room count')
-ok(denied(await as('authenticated', ADMIN, `delete from public.apartments where id='A-101' returning id`)), 'admin cannot delete apartments from the app')
-r = await as('authenticated', ADMIN, `select updated_at > created_at as touched from public.apartments where id='A-101'`)
+ok(!!(await as('authenticated', ADMIN, `update public.apartments set number='X' where id='A-104' returning id`)).error, 'admin cannot change other columns (number)')
+ok(!!(await as('authenticated', ADMIN, `update public.apartments set area=-5 where id='A-104' returning id`)).error, 'check constraint rejects area <= 0')
+ok(!!(await as('authenticated', ADMIN, `update public.apartments set rooms=7 where id='A-104' returning id`)).error, 'check constraint rejects unsupported room count')
+ok(denied(await as('authenticated', ADMIN, `delete from public.apartments where id='A-104' returning id`)), 'admin cannot delete apartments from the app')
+r = await as('authenticated', ADMIN, `select updated_at > created_at as touched from public.apartments where id='A-104'`)
 ok(r.rows?.[0]?.touched === true, 'updated_at is refreshed on update')
-ok(!!(await db.query(`insert into public.apartments (id, building_id, floor, number, area, rooms, price) values ('A-dup','A',1,(select number from public.apartments where id='A-101'),50,1,1)`).catch((e) => ({ error: e.message }))).error, 'apartment number unique per wing/floor')
+ok(!!(await db.query(`insert into public.apartments (id, building_id, floor, number, area, rooms, price) values ('A-dup','A',1,(select number from public.apartments where id='A-104'),50,1,1)`).catch((e) => ({ error: e.message }))).error, 'apartment number unique per wing/floor')
 
 const submit = (id, phone = '+38344123456', name = 'Test Person') =>
   as('anon', null, `select public.submit_inquiry($1, $2, $3, null, 'A', 2, 'A-101', 'Përshëndetje')`, [id, name, phone])

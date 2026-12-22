@@ -8,18 +8,26 @@ import { parseSite, siteSchema } from './site'
 const apartments = apartmentsJson as Apartment[]
 const buildings = buildingsJson as Building[]
 
-describe('demo inventory', () => {
-  it('has exactly 140 apartments with unique ids', () => {
-    expect(apartments).toHaveLength(140)
-    expect(new Set(apartments.map((a) => a.id)).size).toBe(140)
+describe('inventory from the architect\'s unit list', () => {
+  it('has exactly 146 apartments with unique ids', () => {
+    expect(apartments).toHaveLength(146)
+    expect(new Set(apartments.map((a) => a.id)).size).toBe(146)
   })
 
-  it('has 70 apartments per wing, 7 on each of 10 floors', () => {
-    for (const b of buildings) {
-      const list = apartments.filter((a) => a.buildingId === b.id)
-      expect(list).toHaveLength(70)
-      for (let floor = 1; floor <= 10; floor++) expect(list.filter((a) => a.floor === floor)).toHaveLength(7)
+  it('Lamela A: 7 per floor on 1-10; Lamela B: 8 per floor on 1-9 and 4 on floor 10', () => {
+    const a = apartments.filter((x) => x.buildingId === 'A')
+    const b = apartments.filter((x) => x.buildingId === 'B')
+    expect(a).toHaveLength(70)
+    expect(b).toHaveLength(76)
+    for (let floor = 1; floor <= 10; floor++) {
+      expect(a.filter((x) => x.floor === floor)).toHaveLength(7)
+      expect(b.filter((x) => x.floor === floor)).toHaveLength(floor === 10 ? 4 : 8)
     }
+  })
+
+  it('keeps the official numbers and net areas', () => {
+    expect(apartments.find((x) => x.buildingId === 'A' && x.number === '101/A')).toMatchObject({ id: 'A-101A', floor: 1, area: 59.16, rooms: 1 })
+    expect(apartments.find((x) => x.buildingId === 'B' && x.number === '1001')).toMatchObject({ floor: 10, area: 218.43 })
   })
 
   it('apartment numbers are unique per wing and floor', () => {
@@ -27,10 +35,10 @@ describe('demo inventory', () => {
     expect(new Set(keys).size).toBe(keys.length)
   })
 
-  it('uses valid statuses, room types 1–4 and positive areas/prices', () => {
+  it('uses valid statuses, room types 0 (studio) to 4 and positive areas/prices', () => {
     for (const a of apartments) {
       expect(['available', 'reserved', 'sold']).toContain(a.status)
-      expect(a.rooms).toBeGreaterThanOrEqual(1)
+      expect(a.rooms).toBeGreaterThanOrEqual(0)
       expect(a.rooms).toBeLessThanOrEqual(4)
       expect(a.area).toBeGreaterThan(0)
       expect(a.price).toBeGreaterThanOrEqual(0)

@@ -4,7 +4,7 @@ import { StatusBadge } from '../components/ui'
 import { useData } from '../data/DataContext'
 import { asset, formatArea, formatPrice, formatNumber } from '../lib/format'
 import NotFound from './NotFound'
-import { pricePerM2, roomType } from '../lib/domain'
+import { pricePerM2, roomType, unitTypeLabel } from '../lib/domain'
 
 export default function ApartmentPage() {
   const { id } = useParams()
@@ -29,7 +29,8 @@ export default function ApartmentPage() {
     ['Ndërtesa', building.name],
     ['Kati', String(apt.floor)],
     ['Numri', apt.number],
-    ['Sipërfaqja', formatArea(apt.area)],
+    ['Sipërfaqja neto', formatArea(apt.area)],
+    ...(apt.terrace ? ([['Tarraca', formatArea(apt.terrace)]] as [string, string][]) : []),
     ['Tipi', roomType(apt.rooms)],
     ['Çmimi / m²', apt.status === 'sold' || ppm === null ? '—' : `${formatNumber(ppm)} €`],
   ]
@@ -76,7 +77,7 @@ export default function ApartmentPage() {
           <StatusBadge status={apt.status} />
         </div>
         <div className="no-scrollbar -mx-4 mt-3 flex gap-2 overflow-x-auto px-4">
-          {[formatArea(apt.area), `Banesë ${roomType(apt.rooms)}`, `Kati ${apt.floor}`].map((t) => (
+          {[formatArea(apt.area), unitTypeLabel(apt.rooms), `Kati ${apt.floor}`].map((t) => (
             <span key={t} className="shrink-0 rounded-xs bg-navy-50 px-3 py-1 text-sm font-medium text-navy-700">
               {t}
             </span>
@@ -135,7 +136,7 @@ export default function ApartmentPage() {
             <div className="mt-5">
               <div className="mb-2 flex items-baseline justify-between gap-3 text-sm font-medium text-navy-700">Plani i apartamentit <span className="text-xs font-normal text-navy-500">Plan ilustrues, jo projekt i miratuar</span></div>
               <a href={asset(apt.floorPlan)} target="_blank" rel="noreferrer" className="block overflow-hidden rounded-xs ring-1 ring-navy-100 transition hover:ring-gold-400">
-                <img src={asset(apt.floorPlan)} alt={`Plan ilustrues i banesës ${roomType(apt.rooms)}`} className="w-full bg-white" />
+                <img src={asset(apt.floorPlan)} alt={`Plan ilustrues: ${unitTypeLabel(apt.rooms)}`} className="w-full bg-white" />
               </a>
             </div>
 

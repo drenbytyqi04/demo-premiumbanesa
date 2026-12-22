@@ -14,7 +14,7 @@ describe('filter URL state', () => {
   })
 
   it('ignores invalid values and fixes reversed ranges', () => {
-    expect(p('dhoma=0,2,x,9,2&kati=8-3&min=-5&max=abc&lira=yes')).toEqual({ rooms: [2], minFloor: 3, maxFloor: 8, minArea: null, maxArea: null, onlyAvailable: false })
+    expect(p('dhoma=-1,2,x,9,2&kati=8-3&min=-5&max=abc&lira=yes')).toEqual({ rooms: [2], minFloor: 3, maxFloor: 8, minArea: null, maxArea: null, onlyAvailable: false })
     expect(p('min=100&max=60')).toMatchObject({ minArea: 60, maxArea: 100 })
   })
 

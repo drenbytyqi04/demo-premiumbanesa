@@ -32,12 +32,14 @@ buildings.forEach((b, i) => {
   )
 })
 out.push('')
+// apartments that are no longer in the data (e.g. the old 140 demo units) are removed
+out.push(`delete from public.apartments where id not in (${apartments.map((a) => q(a.id)).join(', ')});`)
 for (const a of apartments)
   out.push(
-    `insert into public.apartments (id, building_id, floor, number, area, rooms, price, status, facade_id, polygon, panorama_scene_ids, floor_plan) values (${[
-      q(a.id), q(a.buildingId), a.floor, q(a.number), a.area, a.rooms, a.price, `${q(a.status)}::public.apartment_status`, q(a.facadeId), j(a.polygon), arr(a.panoramaSceneIds), q(a.floorPlan),
+    `insert into public.apartments (id, building_id, floor, number, area, terrace, rooms, price, status, facade_id, polygon, panorama_scene_ids, floor_plan) values (${[
+      q(a.id), q(a.buildingId), a.floor, q(a.number), a.area, a.terrace ?? 'null', a.rooms, a.price, `${q(a.status)}::public.apartment_status`, q(a.facadeId), j(a.polygon), arr(a.panoramaSceneIds), q(a.floorPlan),
     ].join(', ')})`,
-    `  on conflict (id) do update set building_id = excluded.building_id, floor = excluded.floor, number = excluded.number, area = excluded.area, rooms = excluded.rooms, price = excluded.price, status = excluded.status, facade_id = excluded.facade_id, polygon = excluded.polygon, panorama_scene_ids = excluded.panorama_scene_ids, floor_plan = excluded.floor_plan;`,
+    `  on conflict (id) do update set building_id = excluded.building_id, floor = excluded.floor, number = excluded.number, area = excluded.area, terrace = excluded.terrace, rooms = excluded.rooms, price = excluded.price, status = excluded.status, facade_id = excluded.facade_id, polygon = excluded.polygon, panorama_scene_ids = excluded.panorama_scene_ids, floor_plan = excluded.floor_plan;`,
   )
 out.push('', 'commit;', '')
 writeFileSync(join(ROOT, 'supabase', 'seed.sql'), out.join('\n'))

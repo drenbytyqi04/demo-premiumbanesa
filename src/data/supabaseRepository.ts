@@ -39,6 +39,7 @@ interface ApartmentRow {
   floor: number
   number: string
   area: number
+  terrace: number | null
   rooms: number
   price: number
   status: ApartmentStatus
@@ -104,6 +105,7 @@ export const supabaseRepository: DataRepository = {
       floor: r.floor,
       number: r.number,
       area: Number(r.area),
+      ...(r.terrace != null ? { terrace: Number(r.terrace) } : {}),
       rooms: r.rooms,
       price: r.price,
       status: r.status,

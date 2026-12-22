@@ -76,7 +76,7 @@ const overridesSchema = z.object({
         status: z.enum(['available', 'reserved', 'sold']),
         price: z.number().nonnegative(),
         area: z.number().positive(),
-        rooms: z.number().int().min(1).max(10),
+        rooms: z.number().int().min(0).max(10),
       })
       .partial(),
   ),

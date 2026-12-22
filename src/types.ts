@@ -37,7 +37,11 @@ export interface Apartment {
   buildingId: string
   floor: number
   number: string
+  /** net interior area in m² (sum of the rooms on the floor plan) */
   area: number
+  /** terrace/balcony area in m², when known */
+  terrace?: number
+  /** bedrooms: 0 = studio (garsonjerë), 1 = 1+1, … */
   rooms: number
   /** total price in EUR */
   price: number

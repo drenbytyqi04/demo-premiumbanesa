@@ -8,7 +8,9 @@ import type { Apartment, ApartmentStatus } from '../types'
 
 export const ROOM_TYPES = [1, 2, 3, 4] as const
 
-export const roomType = (rooms: number) => `${rooms}+1`
+export const roomType = (rooms: number) => (rooms === 0 ? 'Garsonjerë' : `${rooms}+1`)
+/** "Garsonjerë" or "Banesë 2+1" */
+export const unitTypeLabel = (rooms: number) => (rooms === 0 ? 'Garsonjerë' : `Banesë ${rooms}+1`)
 
 /** €/m², or null when the price or area is missing/zero (never NaN or Infinity). */
 export function pricePerM2(a: Pick<Apartment, 'price' | 'area'>): number | null {

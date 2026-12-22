@@ -138,7 +138,7 @@ export default function ContactSection() {
                   <Field id="rooms" label="Tipi i banesës">
                     <select id="rooms" className={field} {...register('rooms')}>
                       <option value="">Pa preferencë</option>
-                      {[1, 2, 3, 4].map((r) => (
+                      {[0, 1, 2, 3, 4].map((r) => (
                         <option key={r} value={r}>
                           {roomType(r)}
                         </option>

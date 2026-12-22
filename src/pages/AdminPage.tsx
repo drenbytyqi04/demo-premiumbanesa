@@ -5,11 +5,11 @@ import { useData } from '../data/DataContext'
 import type { ApartmentPatch } from '../data/repository'
 import { STATUS_LABELS, formatNumber, formatPrice } from '../lib/format'
 import type { Apartment, ApartmentStatus } from '../types'
-import { pricePerM2 } from '../lib/domain'
+import { pricePerM2, roomType } from '../lib/domain'
 const ppm = (a: { price: number; area: number }) => { const v = pricePerM2(a); return v === null ? '—' : formatNumber(v) }
 
 const STATUSES = Object.keys(STATUS_LABELS) as ApartmentStatus[]
-const ROOMS = [1, 2, 3, 4, 5, 6]
+const ROOMS = [0, 1, 2, 3, 4]
 // shared input style without its fixed width, so each column can size its own control
 const ctrl = inputCls.replace('w-full ', '')
 
@@ -218,7 +218,7 @@ function RoomsSelect({ a, onSave, className = 'w-full' }: { a: Apartment; onSave
     <select className={`${ctrl} ${className}`} value={a.rooms} aria-label={`Dhoma ${a.id}`} onChange={(e) => onSave(a, { rooms: Number(e.target.value) })}>
       {ROOMS.map((r) => (
         <option key={r} value={r}>
-          {r}
+          {roomType(r)}
         </option>
       ))}
     </select>

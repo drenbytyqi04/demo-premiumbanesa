@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
+import { roomType } from '../lib/domain'
 import type { Apartment } from '../types'
 
 export interface FilterState {
@@ -35,7 +36,7 @@ export function parseFilters(params: URLSearchParams): FilterState {
   const rooms = (params.get('dhoma') ?? '')
     .split(',')
     .map(num)
-    .filter((n): n is number => n !== null && Number.isInteger(n) && n >= 1 && n <= 4)
+    .filter((n): n is number => n !== null && Number.isInteger(n) && n >= 0 && n <= 4)
   return { rooms: [...new Set(rooms)].sort((a, b) => a - b), minFloor, maxFloor, minArea, maxArea, onlyAvailable: params.get('lira') === '1' }
 }
 
@@ -129,9 +130,9 @@ export default function Filters({ apartments, filters, resultCount }: Props) {
                   aria-pressed={on}
                   onClick={() => set({ rooms: on ? state.rooms.filter((x) => x !== r) : [...state.rooms, r] })}
                   className={`h-11 min-w-14 px-3 text-sm tabular-nums ring-1 transition-colors ${on ? 'bg-white text-navy-950 ring-white' : 'text-white ring-white/30 hover:ring-white'}`}
-                  title={r === 1 ? '1 dhomë gjumi + dhoma ditore' : `${r} dhoma gjumi + dhoma ditore`}
+                  title={r === 0 ? 'Garsonjerë: dhomë ditore me kuzhinë, pa dhomë gjumi të veçantë' : r === 1 ? '1 dhomë gjumi + dhoma ditore' : `${r} dhoma gjumi + dhoma ditore`}
                 >
-                  {r}+1
+                  {roomType(r)}
                 </button>
               )
             })}

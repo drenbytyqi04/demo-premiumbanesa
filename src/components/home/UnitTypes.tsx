@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { useData } from '../../data/DataContext'
 import { asset, formatPrice, formatNumber } from '../../lib/format'
 import { RevealHeading } from '../motion'
-import { range, roomType, startingPrice } from '../../lib/domain'
+import { range, startingPrice, unitTypeLabel } from '../../lib/domain'
 
 
 export default function UnitTypes() {
@@ -37,10 +37,10 @@ export default function UnitTypes() {
                 className="group grid grid-cols-[96px_1fr] items-center gap-x-4 gap-y-4 py-6 transition sm:grid-cols-[180px_1fr_auto] sm:gap-8"
               >
                 <div className="overflow-hidden rounded-xs bg-white p-2 ring-1 ring-stone-200 transition group-hover:ring-gold-500">
-                  <img src={asset(t.plan)} alt={`Plan ilustrues, banesë ${roomType(t.rooms)}`} className="aspect-[10/7] w-full object-contain" loading="lazy" />
+                  <img src={asset(t.plan)} alt={`Plan ilustrues: ${unitTypeLabel(t.rooms)}`} className="aspect-[10/7] w-full object-contain" loading="lazy" />
                 </div>
                 <div>
-                  <h3 className="font-display text-2xl leading-tight text-navy-950 sm:text-4xl">Banesë {roomType(t.rooms)}</h3>
+                  <h3 className="font-display text-2xl leading-tight text-navy-950 sm:text-4xl">{unitTypeLabel(t.rooms)}</h3>
                   <p className="mt-1 text-navy-600">
                     {formatNumber(t.minArea)} – {formatNumber(t.maxArea)} m²
                   </p>

@@ -1,0 +1,4587 @@
+{
+ "_source": "Apartments from the architect's documents. area = official net area (\"Neto povrsina\") from 'Lista e njesive A4.pdf'; bedrooms, terrace and rooms are read from the floor plans (Planimetritë, Kati 1-10); planArea = sum of the interior rooms on the plan. Wing A = Lamela 1 (L1, straight wing), B = Lamela 2 (L2, angled wing). The owner column of the list is internal and deliberately not copied.",
+ "units": [
+  {
+   "wing": "A",
+   "floor": 1,
+   "number": "101/A",
+   "bedrooms": 1,
+   "area": 59.16,
+   "terrace": 11.63,
+   "planArea": 47.8,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.89
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.08
+    },
+    {
+     "kind": "living",
+     "area": 30.83
+    },
+    {
+     "kind": "terrace",
+     "area": 11.63
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 1,
+   "number": "101/B",
+   "bedrooms": 1,
+   "area": 55.8,
+   "terrace": 8.22,
+   "planArea": 47.58,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.88
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.3
+    },
+    {
+     "kind": "living",
+     "area": 30.4
+    },
+    {
+     "kind": "terrace",
+     "area": 8.22
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 1,
+   "number": "102/A",
+   "bedrooms": 1,
+   "area": 48.05,
+   "terrace": 4.97,
+   "planArea": 43.08,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.05
+    },
+    {
+     "kind": "living",
+     "area": 26.7
+    },
+    {
+     "kind": "terrace",
+     "area": 4.97
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 1,
+   "number": "102/B",
+   "bedrooms": 1,
+   "area": 51.93,
+   "terrace": 8.13,
+   "planArea": 43.81,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.71
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.97
+    },
+    {
+     "kind": "living",
+     "area": 27.13
+    },
+    {
+     "kind": "terrace",
+     "area": 8.13
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 1,
+   "number": "103/A",
+   "bedrooms": 1,
+   "area": 54.58,
+   "terrace": 8.03,
+   "planArea": 46.55,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.62
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.01
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 1,
+   "number": "103/B",
+   "bedrooms": 1,
+   "area": 58.75,
+   "terrace": 12.08,
+   "planArea": 46.68,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.63
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.13
+    },
+    {
+     "kind": "terrace",
+     "area": 12.08
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 1,
+   "number": "104",
+   "bedrooms": 1,
+   "area": 55.19,
+   "terrace": 11.12,
+   "planArea": 44.08,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.45
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.13
+    },
+    {
+     "kind": "living",
+     "area": 27.5
+    },
+    {
+     "kind": "terrace",
+     "area": 11.12
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 2,
+   "number": "201/A",
+   "bedrooms": 1,
+   "area": 55.36,
+   "terrace": 7.83,
+   "planArea": 47.8,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.89
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.08
+    },
+    {
+     "kind": "living",
+     "area": 30.83
+    },
+    {
+     "kind": "terrace",
+     "area": 7.83
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 2,
+   "number": "201/B",
+   "bedrooms": 1,
+   "area": 55.42,
+   "terrace": 7.82,
+   "planArea": 47.6,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.88
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.32
+    },
+    {
+     "kind": "living",
+     "area": 30.4
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 2,
+   "number": "202/A",
+   "bedrooms": 1,
+   "area": 48.36,
+   "terrace": 5.19,
+   "planArea": 43.17,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.07
+    },
+    {
+     "kind": "living",
+     "area": 26.77
+    },
+    {
+     "kind": "terrace",
+     "area": 5.19
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 2,
+   "number": "202/B",
+   "bedrooms": 1,
+   "area": 52.02,
+   "terrace": 8.13,
+   "planArea": 43.9,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.73
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.97
+    },
+    {
+     "kind": "living",
+     "area": 27.2
+    },
+    {
+     "kind": "terrace",
+     "area": 8.13
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 2,
+   "number": "203/A",
+   "bedrooms": 1,
+   "area": 54.58,
+   "terrace": 8.03,
+   "planArea": 46.55,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.62
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.01
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 2,
+   "number": "203/B",
+   "bedrooms": 1,
+   "area": 54.7,
+   "terrace": 8.03,
+   "planArea": 46.68,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.63
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.13
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 2,
+   "number": "204",
+   "bedrooms": 1,
+   "area": 51.59,
+   "terrace": 7.51,
+   "planArea": 44.08,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.45
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.13
+    },
+    {
+     "kind": "living",
+     "area": 27.5
+    },
+    {
+     "kind": "terrace",
+     "area": 7.51
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 3,
+   "number": "301/A",
+   "bedrooms": 1,
+   "area": 55.36,
+   "terrace": 7.83,
+   "planArea": 47.8,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.89
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.08
+    },
+    {
+     "kind": "living",
+     "area": 30.83
+    },
+    {
+     "kind": "terrace",
+     "area": 7.83
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 3,
+   "number": "301/B",
+   "bedrooms": 1,
+   "area": 55.42,
+   "terrace": 7.82,
+   "planArea": 47.6,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.88
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.32
+    },
+    {
+     "kind": "living",
+     "area": 30.4
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 3,
+   "number": "302/A",
+   "bedrooms": 1,
+   "area": 48.36,
+   "terrace": 5.19,
+   "planArea": 43.17,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.07
+    },
+    {
+     "kind": "living",
+     "area": 26.77
+    },
+    {
+     "kind": "terrace",
+     "area": 5.19
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 3,
+   "number": "302/B",
+   "bedrooms": 1,
+   "area": 52.02,
+   "terrace": 8.13,
+   "planArea": 43.9,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.73
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.97
+    },
+    {
+     "kind": "living",
+     "area": 27.2
+    },
+    {
+     "kind": "terrace",
+     "area": 8.13
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 3,
+   "number": "303/A",
+   "bedrooms": 1,
+   "area": 54.58,
+   "terrace": 8.03,
+   "planArea": 46.55,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.62
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.01
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 3,
+   "number": "303/B",
+   "bedrooms": 1,
+   "area": 54.7,
+   "terrace": 8.03,
+   "planArea": 46.68,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.63
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.13
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 3,
+   "number": "304",
+   "bedrooms": 1,
+   "area": 51.59,
+   "terrace": 7.51,
+   "planArea": 44.08,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.45
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.13
+    },
+    {
+     "kind": "living",
+     "area": 27.5
+    },
+    {
+     "kind": "terrace",
+     "area": 7.51
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 4,
+   "number": "401/A",
+   "bedrooms": 1,
+   "area": 55.36,
+   "terrace": 7.83,
+   "planArea": 47.8,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.89
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.08
+    },
+    {
+     "kind": "living",
+     "area": 30.83
+    },
+    {
+     "kind": "terrace",
+     "area": 7.83
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 4,
+   "number": "401/B",
+   "bedrooms": 1,
+   "area": 55.42,
+   "terrace": 7.82,
+   "planArea": 47.6,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.88
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.32
+    },
+    {
+     "kind": "living",
+     "area": 30.4
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 4,
+   "number": "402/A",
+   "bedrooms": 1,
+   "area": 48.36,
+   "terrace": 5.19,
+   "planArea": 43.17,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.07
+    },
+    {
+     "kind": "living",
+     "area": 26.77
+    },
+    {
+     "kind": "terrace",
+     "area": 5.19
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 4,
+   "number": "402/B",
+   "bedrooms": 1,
+   "area": 52.02,
+   "terrace": 8.13,
+   "planArea": 43.9,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.73
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.97
+    },
+    {
+     "kind": "living",
+     "area": 27.2
+    },
+    {
+     "kind": "terrace",
+     "area": 8.13
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 4,
+   "number": "403/A",
+   "bedrooms": 1,
+   "area": 54.58,
+   "terrace": 8.03,
+   "planArea": 46.55,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.62
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.01
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 4,
+   "number": "403/B",
+   "bedrooms": 1,
+   "area": 54.7,
+   "terrace": 8.03,
+   "planArea": 46.68,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.63
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.13
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 4,
+   "number": "404",
+   "bedrooms": 1,
+   "area": 51.59,
+   "terrace": 7.51,
+   "planArea": 44.08,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.45
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.13
+    },
+    {
+     "kind": "living",
+     "area": 27.5
+    },
+    {
+     "kind": "terrace",
+     "area": 7.51
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 5,
+   "number": "501/A",
+   "bedrooms": 1,
+   "area": 55.36,
+   "terrace": 7.83,
+   "planArea": 47.8,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.89
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.08
+    },
+    {
+     "kind": "living",
+     "area": 30.83
+    },
+    {
+     "kind": "terrace",
+     "area": 7.83
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 5,
+   "number": "501/B",
+   "bedrooms": 1,
+   "area": 55.42,
+   "terrace": 7.82,
+   "planArea": 47.6,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.88
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.32
+    },
+    {
+     "kind": "living",
+     "area": 30.4
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 5,
+   "number": "502/A",
+   "bedrooms": 1,
+   "area": 48.36,
+   "terrace": 5.19,
+   "planArea": 43.17,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.07
+    },
+    {
+     "kind": "living",
+     "area": 26.77
+    },
+    {
+     "kind": "terrace",
+     "area": 5.19
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 5,
+   "number": "502/B",
+   "bedrooms": 1,
+   "area": 52.02,
+   "terrace": 8.13,
+   "planArea": 43.9,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.73
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.97
+    },
+    {
+     "kind": "living",
+     "area": 27.2
+    },
+    {
+     "kind": "terrace",
+     "area": 8.13
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 5,
+   "number": "503/A",
+   "bedrooms": 1,
+   "area": 54.58,
+   "terrace": 8.03,
+   "planArea": 46.55,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.62
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.01
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 5,
+   "number": "503/B",
+   "bedrooms": 1,
+   "area": 54.7,
+   "terrace": 8.03,
+   "planArea": 46.68,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.63
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.13
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 5,
+   "number": "504",
+   "bedrooms": 1,
+   "area": 51.59,
+   "terrace": 7.51,
+   "planArea": 44.08,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.45
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.13
+    },
+    {
+     "kind": "living",
+     "area": 27.5
+    },
+    {
+     "kind": "terrace",
+     "area": 7.51
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 6,
+   "number": "601/A",
+   "bedrooms": 1,
+   "area": 55.36,
+   "terrace": 7.83,
+   "planArea": 47.8,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.89
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.08
+    },
+    {
+     "kind": "living",
+     "area": 30.83
+    },
+    {
+     "kind": "terrace",
+     "area": 7.83
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 6,
+   "number": "601/B",
+   "bedrooms": 1,
+   "area": 55.42,
+   "terrace": 7.82,
+   "planArea": 47.6,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.88
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.32
+    },
+    {
+     "kind": "living",
+     "area": 30.4
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 6,
+   "number": "602/A",
+   "bedrooms": 1,
+   "area": 48.36,
+   "terrace": 5.19,
+   "planArea": 43.17,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.07
+    },
+    {
+     "kind": "living",
+     "area": 26.77
+    },
+    {
+     "kind": "terrace",
+     "area": 5.19
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 6,
+   "number": "602/B",
+   "bedrooms": 1,
+   "area": 52.02,
+   "terrace": 8.13,
+   "planArea": 43.9,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.73
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.97
+    },
+    {
+     "kind": "living",
+     "area": 27.2
+    },
+    {
+     "kind": "terrace",
+     "area": 8.13
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 6,
+   "number": "603/A",
+   "bedrooms": 1,
+   "area": 54.58,
+   "terrace": 8.03,
+   "planArea": 46.55,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.62
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.01
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 6,
+   "number": "603/B",
+   "bedrooms": 1,
+   "area": 54.7,
+   "terrace": 8.03,
+   "planArea": 46.68,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.63
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.13
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 6,
+   "number": "604",
+   "bedrooms": 1,
+   "area": 51.59,
+   "terrace": 7.51,
+   "planArea": 44.08,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.45
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.13
+    },
+    {
+     "kind": "living",
+     "area": 27.5
+    },
+    {
+     "kind": "terrace",
+     "area": 7.51
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 7,
+   "number": "701/A",
+   "bedrooms": 1,
+   "area": 55.36,
+   "terrace": 7.83,
+   "planArea": 47.8,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.89
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.08
+    },
+    {
+     "kind": "living",
+     "area": 30.83
+    },
+    {
+     "kind": "terrace",
+     "area": 7.83
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 7,
+   "number": "701/B",
+   "bedrooms": 1,
+   "area": 55.42,
+   "terrace": 7.82,
+   "planArea": 47.6,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.88
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.32
+    },
+    {
+     "kind": "living",
+     "area": 30.4
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 7,
+   "number": "702/A",
+   "bedrooms": 1,
+   "area": 48.36,
+   "terrace": 5.19,
+   "planArea": 43.17,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.07
+    },
+    {
+     "kind": "living",
+     "area": 26.77
+    },
+    {
+     "kind": "terrace",
+     "area": 5.19
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 7,
+   "number": "702/B",
+   "bedrooms": 1,
+   "area": 52.02,
+   "terrace": 8.13,
+   "planArea": 43.9,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.73
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.97
+    },
+    {
+     "kind": "living",
+     "area": 27.2
+    },
+    {
+     "kind": "terrace",
+     "area": 8.13
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 7,
+   "number": "703/A",
+   "bedrooms": 1,
+   "area": 54.58,
+   "terrace": 8.03,
+   "planArea": 46.55,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.62
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.01
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 7,
+   "number": "703/B",
+   "bedrooms": 1,
+   "area": 54.7,
+   "terrace": 8.03,
+   "planArea": 46.68,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.63
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.13
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 7,
+   "number": "704",
+   "bedrooms": 1,
+   "area": 51.59,
+   "terrace": 7.51,
+   "planArea": 44.08,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.45
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.13
+    },
+    {
+     "kind": "living",
+     "area": 27.5
+    },
+    {
+     "kind": "terrace",
+     "area": 7.51
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 8,
+   "number": "801/A",
+   "bedrooms": 1,
+   "area": 55.36,
+   "terrace": 7.83,
+   "planArea": 47.8,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.89
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.08
+    },
+    {
+     "kind": "living",
+     "area": 30.83
+    },
+    {
+     "kind": "terrace",
+     "area": 7.83
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 8,
+   "number": "801/B",
+   "bedrooms": 1,
+   "area": 55.42,
+   "terrace": 7.82,
+   "planArea": 47.6,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.88
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.32
+    },
+    {
+     "kind": "living",
+     "area": 30.4
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 8,
+   "number": "802/A",
+   "bedrooms": 1,
+   "area": 48.36,
+   "terrace": 5.19,
+   "planArea": 43.17,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.07
+    },
+    {
+     "kind": "living",
+     "area": 26.77
+    },
+    {
+     "kind": "terrace",
+     "area": 5.19
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 8,
+   "number": "802/B",
+   "bedrooms": 1,
+   "area": 52.02,
+   "terrace": 8.13,
+   "planArea": 43.9,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.73
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.97
+    },
+    {
+     "kind": "living",
+     "area": 27.2
+    },
+    {
+     "kind": "terrace",
+     "area": 8.13
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 8,
+   "number": "803/A",
+   "bedrooms": 1,
+   "area": 54.58,
+   "terrace": 8.03,
+   "planArea": 46.55,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.62
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.01
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 8,
+   "number": "803/B",
+   "bedrooms": 1,
+   "area": 54.7,
+   "terrace": 8.03,
+   "planArea": 46.68,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.63
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.13
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 8,
+   "number": "804",
+   "bedrooms": 1,
+   "area": 51.59,
+   "terrace": 7.51,
+   "planArea": 44.08,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.45
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.13
+    },
+    {
+     "kind": "living",
+     "area": 27.5
+    },
+    {
+     "kind": "terrace",
+     "area": 7.51
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 9,
+   "number": "901/A",
+   "bedrooms": 1,
+   "area": 55.36,
+   "terrace": 7.83,
+   "planArea": 47.8,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.89
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.08
+    },
+    {
+     "kind": "living",
+     "area": 30.83
+    },
+    {
+     "kind": "terrace",
+     "area": 7.83
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 9,
+   "number": "901/B",
+   "bedrooms": 1,
+   "area": 55.42,
+   "terrace": 7.82,
+   "planArea": 47.6,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.88
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.32
+    },
+    {
+     "kind": "living",
+     "area": 30.4
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 9,
+   "number": "902/A",
+   "bedrooms": 1,
+   "area": 48.36,
+   "terrace": 5.19,
+   "planArea": 43.17,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.07
+    },
+    {
+     "kind": "living",
+     "area": 26.77
+    },
+    {
+     "kind": "terrace",
+     "area": 5.19
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 9,
+   "number": "902/B",
+   "bedrooms": 1,
+   "area": 52.02,
+   "terrace": 8.13,
+   "planArea": 43.9,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.73
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.97
+    },
+    {
+     "kind": "living",
+     "area": 27.2
+    },
+    {
+     "kind": "terrace",
+     "area": 8.13
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 9,
+   "number": "903/A",
+   "bedrooms": 1,
+   "area": 54.58,
+   "terrace": 8.03,
+   "planArea": 46.55,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.62
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.01
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 9,
+   "number": "903/B",
+   "bedrooms": 1,
+   "area": 54.61,
+   "terrace": 7.93,
+   "planArea": 46.68,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.63
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.13
+    },
+    {
+     "kind": "terrace",
+     "area": 7.93
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 9,
+   "number": "904",
+   "bedrooms": 1,
+   "area": 51.59,
+   "terrace": 7.51,
+   "planArea": 44.08,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.45
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.13
+    },
+    {
+     "kind": "living",
+     "area": 27.5
+    },
+    {
+     "kind": "terrace",
+     "area": 7.51
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 10,
+   "number": "1001/A",
+   "bedrooms": 1,
+   "area": 53.46,
+   "terrace": 5.93,
+   "planArea": 47.8,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.89
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.08
+    },
+    {
+     "kind": "living",
+     "area": 30.83
+    },
+    {
+     "kind": "terrace",
+     "area": 5.93
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 10,
+   "number": "1001/B",
+   "bedrooms": 1,
+   "area": 55.42,
+   "terrace": 7.82,
+   "planArea": 47.6,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.88
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.32
+    },
+    {
+     "kind": "living",
+     "area": 30.4
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 10,
+   "number": "1002/A",
+   "bedrooms": 1,
+   "area": 48.36,
+   "terrace": 5.19,
+   "planArea": 43.17,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.07
+    },
+    {
+     "kind": "living",
+     "area": 26.77
+    },
+    {
+     "kind": "terrace",
+     "area": 5.19
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 10,
+   "number": "1002/B",
+   "bedrooms": 1,
+   "area": 52.02,
+   "terrace": 8.13,
+   "planArea": 43.9,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.73
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.97
+    },
+    {
+     "kind": "living",
+     "area": 27.2
+    },
+    {
+     "kind": "terrace",
+     "area": 8.13
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 10,
+   "number": "1003/A",
+   "bedrooms": 1,
+   "area": 54.58,
+   "terrace": 8.03,
+   "planArea": 46.55,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.62
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.01
+    },
+    {
+     "kind": "terrace",
+     "area": 8.03
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 10,
+   "number": "1003/B",
+   "bedrooms": 1,
+   "area": 46.67,
+   "terrace": 7.93,
+   "planArea": 46.68,
+   "rooms": [
+    {
+     "kind": "terrace",
+     "area": 7.93
+    },
+    {
+     "kind": "bath",
+     "area": 4.63
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.92
+    },
+    {
+     "kind": "living",
+     "area": 30.13
+    }
+   ]
+  },
+  {
+   "wing": "A",
+   "floor": 10,
+   "number": "1004",
+   "bedrooms": 1,
+   "area": 51.59,
+   "terrace": 7.51,
+   "planArea": 44.08,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.45
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.13
+    },
+    {
+     "kind": "living",
+     "area": 27.5
+    },
+    {
+     "kind": "terrace",
+     "area": 7.51
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 1,
+   "number": "101",
+   "bedrooms": 3,
+   "area": 116.61,
+   "terrace": 20.47,
+   "planArea": 96.15,
+   "rooms": [
+    {
+     "kind": "?",
+     "area": 1.56
+    },
+    {
+     "kind": "bath",
+     "area": 4.66
+    },
+    {
+     "kind": "bath",
+     "area": 4.58
+    },
+    {
+     "kind": "bedroom",
+     "area": 15.07
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.57
+    },
+    {
+     "kind": "bedroom",
+     "area": 9.08
+    },
+    {
+     "kind": "hall",
+     "area": 13.87
+    },
+    {
+     "kind": "living",
+     "area": 33.96
+    },
+    {
+     "kind": "terrace",
+     "area": 11.63
+    },
+    {
+     "kind": "terrace",
+     "area": 4.87
+    },
+    {
+     "kind": "terrace",
+     "area": 3.97
+    },
+    {
+     "kind": "wc",
+     "area": 1.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 1,
+   "number": "102/A",
+   "bedrooms": 1,
+   "area": 47.34,
+   "terrace": 3.93,
+   "planArea": 43.41,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.03
+    },
+    {
+     "kind": "hall",
+     "area": 3.98
+    },
+    {
+     "kind": "living",
+     "area": 23.07
+    },
+    {
+     "kind": "terrace",
+     "area": 3.93
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 1,
+   "number": "102/B",
+   "bedrooms": 0,
+   "area": 40.49,
+   "terrace": 3.47,
+   "planArea": 37.02,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "hall",
+     "area": 1.95
+    },
+    {
+     "kind": "living",
+     "area": 30.74
+    },
+    {
+     "kind": "terrace",
+     "area": 3.47
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 1,
+   "number": "103",
+   "bedrooms": 1,
+   "area": 51.88,
+   "terrace": 7.52,
+   "planArea": 44.37,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.77
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.06
+    },
+    {
+     "kind": "hall",
+     "area": 2.29
+    },
+    {
+     "kind": "living",
+     "area": 25.25
+    },
+    {
+     "kind": "terrace",
+     "area": 7.52
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 1,
+   "number": "104/A",
+   "bedrooms": 2,
+   "area": 79.04,
+   "terrace": 5.25,
+   "planArea": 73.79,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 3.39
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.83
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.28
+    },
+    {
+     "kind": "hall",
+     "area": 11.11
+    },
+    {
+     "kind": "living",
+     "area": 30.88
+    },
+    {
+     "kind": "terrace",
+     "area": 5.25
+    },
+    {
+     "kind": "wc",
+     "area": 3.3
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 1,
+   "number": "104/B",
+   "bedrooms": 1,
+   "area": 57.77,
+   "terrace": 11.49,
+   "planArea": 46.27,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 5.41
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.36
+    },
+    {
+     "kind": "hall",
+     "area": 3.68
+    },
+    {
+     "kind": "living",
+     "area": 25.82
+    },
+    {
+     "kind": "terrace",
+     "area": 11.49
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 1,
+   "number": "105",
+   "bedrooms": 1,
+   "area": 54.79,
+   "terrace": 10.76,
+   "planArea": 44.03,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.32
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.17
+    },
+    {
+     "kind": "hall",
+     "area": 4.7
+    },
+    {
+     "kind": "living",
+     "area": 22.84
+    },
+    {
+     "kind": "terrace",
+     "area": 10.76
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 1,
+   "number": "106",
+   "bedrooms": 0,
+   "area": 35.9,
+   "terrace": 7.25,
+   "planArea": 28.66,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.74
+    },
+    {
+     "kind": "hall",
+     "area": 2.0
+    },
+    {
+     "kind": "living",
+     "area": 21.92
+    },
+    {
+     "kind": "terrace",
+     "area": 7.25
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 2,
+   "number": "201",
+   "bedrooms": 3,
+   "area": 108.05,
+   "terrace": 11.9,
+   "planArea": 96.15,
+   "rooms": [
+    {
+     "kind": "?",
+     "area": 1.56
+    },
+    {
+     "kind": "bath",
+     "area": 4.66
+    },
+    {
+     "kind": "bath",
+     "area": 4.58
+    },
+    {
+     "kind": "bedroom",
+     "area": 15.07
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.57
+    },
+    {
+     "kind": "bedroom",
+     "area": 9.08
+    },
+    {
+     "kind": "hall",
+     "area": 13.87
+    },
+    {
+     "kind": "living",
+     "area": 33.96
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    },
+    {
+     "kind": "terrace",
+     "area": 4.08
+    },
+    {
+     "kind": "wc",
+     "area": 1.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 2,
+   "number": "202/A",
+   "bedrooms": 1,
+   "area": 47.21,
+   "terrace": 3.8,
+   "planArea": 43.41,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.03
+    },
+    {
+     "kind": "hall",
+     "area": 3.98
+    },
+    {
+     "kind": "living",
+     "area": 23.07
+    },
+    {
+     "kind": "terrace",
+     "area": 3.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 2,
+   "number": "202/B",
+   "bedrooms": 0,
+   "area": 40.81,
+   "terrace": 3.79,
+   "planArea": 37.02,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "hall",
+     "area": 1.95
+    },
+    {
+     "kind": "living",
+     "area": 30.74
+    },
+    {
+     "kind": "terrace",
+     "area": 3.79
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 2,
+   "number": "203",
+   "bedrooms": 1,
+   "area": 51.8,
+   "terrace": 7.44,
+   "planArea": 44.37,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.77
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.06
+    },
+    {
+     "kind": "hall",
+     "area": 2.29
+    },
+    {
+     "kind": "living",
+     "area": 25.25
+    },
+    {
+     "kind": "terrace",
+     "area": 7.44
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 2,
+   "number": "204/A",
+   "bedrooms": 2,
+   "area": 78.72,
+   "terrace": 4.96,
+   "planArea": 73.77,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 3.39
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.83
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.28
+    },
+    {
+     "kind": "hall",
+     "area": 11.09
+    },
+    {
+     "kind": "living",
+     "area": 30.88
+    },
+    {
+     "kind": "terrace",
+     "area": 4.96
+    },
+    {
+     "kind": "wc",
+     "area": 3.3
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 2,
+   "number": "204/B",
+   "bedrooms": 1,
+   "area": 54.0,
+   "terrace": 7.72,
+   "planArea": 46.27,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 5.41
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.36
+    },
+    {
+     "kind": "hall",
+     "area": 3.68
+    },
+    {
+     "kind": "living",
+     "area": 25.82
+    },
+    {
+     "kind": "terrace",
+     "area": 7.72
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 2,
+   "number": "205",
+   "bedrooms": 1,
+   "area": 51.36,
+   "terrace": 7.33,
+   "planArea": 44.03,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.32
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.17
+    },
+    {
+     "kind": "hall",
+     "area": 4.7
+    },
+    {
+     "kind": "living",
+     "area": 22.84
+    },
+    {
+     "kind": "terrace",
+     "area": 7.33
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 2,
+   "number": "206",
+   "bedrooms": 0,
+   "area": 32.43,
+   "terrace": 3.56,
+   "planArea": 28.88,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.57
+    },
+    {
+     "kind": "hall",
+     "area": 2.05
+    },
+    {
+     "kind": "living",
+     "area": 22.26
+    },
+    {
+     "kind": "terrace",
+     "area": 3.56
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 3,
+   "number": "301",
+   "bedrooms": 3,
+   "area": 108.05,
+   "terrace": 11.9,
+   "planArea": 96.15,
+   "rooms": [
+    {
+     "kind": "?",
+     "area": 1.56
+    },
+    {
+     "kind": "bath",
+     "area": 4.66
+    },
+    {
+     "kind": "bath",
+     "area": 4.58
+    },
+    {
+     "kind": "bedroom",
+     "area": 15.07
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.57
+    },
+    {
+     "kind": "bedroom",
+     "area": 9.08
+    },
+    {
+     "kind": "hall",
+     "area": 13.87
+    },
+    {
+     "kind": "living",
+     "area": 33.96
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    },
+    {
+     "kind": "terrace",
+     "area": 4.08
+    },
+    {
+     "kind": "wc",
+     "area": 1.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 3,
+   "number": "302/A",
+   "bedrooms": 1,
+   "area": 47.21,
+   "terrace": 3.8,
+   "planArea": 43.41,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.03
+    },
+    {
+     "kind": "hall",
+     "area": 3.98
+    },
+    {
+     "kind": "living",
+     "area": 23.07
+    },
+    {
+     "kind": "terrace",
+     "area": 3.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 3,
+   "number": "302/B",
+   "bedrooms": 0,
+   "area": 40.81,
+   "terrace": 3.79,
+   "planArea": 37.02,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "hall",
+     "area": 1.95
+    },
+    {
+     "kind": "living",
+     "area": 30.74
+    },
+    {
+     "kind": "terrace",
+     "area": 3.79
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 3,
+   "number": "303",
+   "bedrooms": 1,
+   "area": 51.8,
+   "terrace": 7.44,
+   "planArea": 44.37,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.77
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.06
+    },
+    {
+     "kind": "hall",
+     "area": 2.29
+    },
+    {
+     "kind": "living",
+     "area": 25.25
+    },
+    {
+     "kind": "terrace",
+     "area": 7.44
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 3,
+   "number": "304/A",
+   "bedrooms": 2,
+   "area": 78.72,
+   "terrace": 4.96,
+   "planArea": 73.77,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 3.39
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.83
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.28
+    },
+    {
+     "kind": "hall",
+     "area": 11.09
+    },
+    {
+     "kind": "living",
+     "area": 30.88
+    },
+    {
+     "kind": "terrace",
+     "area": 4.96
+    },
+    {
+     "kind": "wc",
+     "area": 3.3
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 3,
+   "number": "304/B",
+   "bedrooms": 1,
+   "area": 54.0,
+   "terrace": 7.72,
+   "planArea": 46.27,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 5.41
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.36
+    },
+    {
+     "kind": "hall",
+     "area": 3.68
+    },
+    {
+     "kind": "living",
+     "area": 25.82
+    },
+    {
+     "kind": "terrace",
+     "area": 7.72
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 3,
+   "number": "305/A",
+   "bedrooms": 1,
+   "area": 51.36,
+   "terrace": 7.33,
+   "planArea": 44.03,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.32
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.17
+    },
+    {
+     "kind": "hall",
+     "area": 4.7
+    },
+    {
+     "kind": "living",
+     "area": 22.84
+    },
+    {
+     "kind": "terrace",
+     "area": 7.33
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 3,
+   "number": "305/B",
+   "bedrooms": 0,
+   "area": 32.43,
+   "terrace": 3.56,
+   "planArea": 28.88,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.57
+    },
+    {
+     "kind": "hall",
+     "area": 2.05
+    },
+    {
+     "kind": "living",
+     "area": 22.26
+    },
+    {
+     "kind": "terrace",
+     "area": 3.56
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 4,
+   "number": "401",
+   "bedrooms": 3,
+   "area": 108.05,
+   "terrace": 11.9,
+   "planArea": 96.15,
+   "rooms": [
+    {
+     "kind": "?",
+     "area": 1.56
+    },
+    {
+     "kind": "bath",
+     "area": 4.66
+    },
+    {
+     "kind": "bath",
+     "area": 4.58
+    },
+    {
+     "kind": "bedroom",
+     "area": 15.07
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.57
+    },
+    {
+     "kind": "bedroom",
+     "area": 9.08
+    },
+    {
+     "kind": "hall",
+     "area": 13.87
+    },
+    {
+     "kind": "living",
+     "area": 33.96
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    },
+    {
+     "kind": "terrace",
+     "area": 4.08
+    },
+    {
+     "kind": "wc",
+     "area": 1.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 4,
+   "number": "402/A",
+   "bedrooms": 1,
+   "area": 47.21,
+   "terrace": 3.8,
+   "planArea": 43.41,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.03
+    },
+    {
+     "kind": "hall",
+     "area": 3.98
+    },
+    {
+     "kind": "living",
+     "area": 23.07
+    },
+    {
+     "kind": "terrace",
+     "area": 3.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 4,
+   "number": "402/B",
+   "bedrooms": 0,
+   "area": 40.81,
+   "terrace": 3.79,
+   "planArea": 37.02,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "hall",
+     "area": 1.95
+    },
+    {
+     "kind": "living",
+     "area": 30.74
+    },
+    {
+     "kind": "terrace",
+     "area": 3.79
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 4,
+   "number": "403",
+   "bedrooms": 1,
+   "area": 51.8,
+   "terrace": 7.44,
+   "planArea": 44.37,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.77
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.06
+    },
+    {
+     "kind": "hall",
+     "area": 2.29
+    },
+    {
+     "kind": "living",
+     "area": 25.25
+    },
+    {
+     "kind": "terrace",
+     "area": 7.44
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 4,
+   "number": "404/A",
+   "bedrooms": 2,
+   "area": 78.72,
+   "terrace": 4.96,
+   "planArea": 73.77,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 3.39
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.83
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.28
+    },
+    {
+     "kind": "hall",
+     "area": 11.09
+    },
+    {
+     "kind": "living",
+     "area": 30.88
+    },
+    {
+     "kind": "terrace",
+     "area": 4.96
+    },
+    {
+     "kind": "wc",
+     "area": 3.3
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 4,
+   "number": "404/B",
+   "bedrooms": 1,
+   "area": 54.0,
+   "terrace": 7.72,
+   "planArea": 46.27,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 5.41
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.36
+    },
+    {
+     "kind": "hall",
+     "area": 3.68
+    },
+    {
+     "kind": "living",
+     "area": 25.82
+    },
+    {
+     "kind": "terrace",
+     "area": 7.72
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 4,
+   "number": "405/A",
+   "bedrooms": 1,
+   "area": 51.36,
+   "terrace": 7.33,
+   "planArea": 44.03,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.32
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.17
+    },
+    {
+     "kind": "hall",
+     "area": 4.7
+    },
+    {
+     "kind": "living",
+     "area": 22.84
+    },
+    {
+     "kind": "terrace",
+     "area": 7.33
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 4,
+   "number": "405/B",
+   "bedrooms": 0,
+   "area": 32.43,
+   "terrace": 3.56,
+   "planArea": 28.88,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.57
+    },
+    {
+     "kind": "hall",
+     "area": 2.05
+    },
+    {
+     "kind": "living",
+     "area": 22.26
+    },
+    {
+     "kind": "terrace",
+     "area": 3.56
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 5,
+   "number": "501",
+   "bedrooms": 3,
+   "area": 108.05,
+   "terrace": 11.9,
+   "planArea": 96.15,
+   "rooms": [
+    {
+     "kind": "?",
+     "area": 1.56
+    },
+    {
+     "kind": "bath",
+     "area": 4.66
+    },
+    {
+     "kind": "bath",
+     "area": 4.58
+    },
+    {
+     "kind": "bedroom",
+     "area": 15.07
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.57
+    },
+    {
+     "kind": "bedroom",
+     "area": 9.08
+    },
+    {
+     "kind": "hall",
+     "area": 13.87
+    },
+    {
+     "kind": "living",
+     "area": 33.96
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    },
+    {
+     "kind": "terrace",
+     "area": 4.08
+    },
+    {
+     "kind": "wc",
+     "area": 1.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 5,
+   "number": "502/A",
+   "bedrooms": 1,
+   "area": 47.21,
+   "terrace": 3.8,
+   "planArea": 43.41,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.03
+    },
+    {
+     "kind": "hall",
+     "area": 3.98
+    },
+    {
+     "kind": "living",
+     "area": 23.07
+    },
+    {
+     "kind": "terrace",
+     "area": 3.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 5,
+   "number": "502/B",
+   "bedrooms": 0,
+   "area": 40.81,
+   "terrace": 3.79,
+   "planArea": 37.02,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "hall",
+     "area": 1.95
+    },
+    {
+     "kind": "living",
+     "area": 30.74
+    },
+    {
+     "kind": "terrace",
+     "area": 3.79
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 5,
+   "number": "503",
+   "bedrooms": 1,
+   "area": 51.8,
+   "terrace": 7.44,
+   "planArea": 44.37,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.77
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.06
+    },
+    {
+     "kind": "hall",
+     "area": 2.29
+    },
+    {
+     "kind": "living",
+     "area": 25.25
+    },
+    {
+     "kind": "terrace",
+     "area": 7.44
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 5,
+   "number": "504/A",
+   "bedrooms": 2,
+   "area": 78.72,
+   "terrace": 4.96,
+   "planArea": 73.77,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 3.39
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.83
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.28
+    },
+    {
+     "kind": "hall",
+     "area": 11.09
+    },
+    {
+     "kind": "living",
+     "area": 30.88
+    },
+    {
+     "kind": "terrace",
+     "area": 4.96
+    },
+    {
+     "kind": "wc",
+     "area": 3.3
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 5,
+   "number": "504/B",
+   "bedrooms": 1,
+   "area": 54.0,
+   "terrace": 7.72,
+   "planArea": 46.27,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 5.41
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.36
+    },
+    {
+     "kind": "hall",
+     "area": 3.68
+    },
+    {
+     "kind": "living",
+     "area": 25.82
+    },
+    {
+     "kind": "terrace",
+     "area": 7.72
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 5,
+   "number": "505/A",
+   "bedrooms": 1,
+   "area": 51.36,
+   "terrace": 7.33,
+   "planArea": 44.03,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.32
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.17
+    },
+    {
+     "kind": "hall",
+     "area": 4.7
+    },
+    {
+     "kind": "living",
+     "area": 22.84
+    },
+    {
+     "kind": "terrace",
+     "area": 7.33
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 5,
+   "number": "505/B",
+   "bedrooms": 0,
+   "area": 32.43,
+   "terrace": 3.56,
+   "planArea": 28.88,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.57
+    },
+    {
+     "kind": "hall",
+     "area": 2.05
+    },
+    {
+     "kind": "living",
+     "area": 22.26
+    },
+    {
+     "kind": "terrace",
+     "area": 3.56
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 6,
+   "number": "601",
+   "bedrooms": 3,
+   "area": 108.05,
+   "terrace": 11.9,
+   "planArea": 96.15,
+   "rooms": [
+    {
+     "kind": "?",
+     "area": 1.56
+    },
+    {
+     "kind": "bath",
+     "area": 4.66
+    },
+    {
+     "kind": "bath",
+     "area": 4.58
+    },
+    {
+     "kind": "bedroom",
+     "area": 15.07
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.57
+    },
+    {
+     "kind": "bedroom",
+     "area": 9.08
+    },
+    {
+     "kind": "hall",
+     "area": 13.87
+    },
+    {
+     "kind": "living",
+     "area": 33.96
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    },
+    {
+     "kind": "terrace",
+     "area": 4.08
+    },
+    {
+     "kind": "wc",
+     "area": 1.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 6,
+   "number": "602/A",
+   "bedrooms": 1,
+   "area": 47.21,
+   "terrace": 3.8,
+   "planArea": 43.41,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.03
+    },
+    {
+     "kind": "hall",
+     "area": 3.98
+    },
+    {
+     "kind": "living",
+     "area": 23.07
+    },
+    {
+     "kind": "terrace",
+     "area": 3.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 6,
+   "number": "602/B",
+   "bedrooms": 0,
+   "area": 40.81,
+   "terrace": 3.79,
+   "planArea": 37.02,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "hall",
+     "area": 1.95
+    },
+    {
+     "kind": "living",
+     "area": 30.74
+    },
+    {
+     "kind": "terrace",
+     "area": 3.79
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 6,
+   "number": "603",
+   "bedrooms": 1,
+   "area": 51.8,
+   "terrace": 7.44,
+   "planArea": 44.37,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.77
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.06
+    },
+    {
+     "kind": "hall",
+     "area": 2.29
+    },
+    {
+     "kind": "living",
+     "area": 25.25
+    },
+    {
+     "kind": "terrace",
+     "area": 7.44
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 6,
+   "number": "604/A",
+   "bedrooms": 2,
+   "area": 78.72,
+   "terrace": 4.96,
+   "planArea": 73.77,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 3.39
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.83
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.28
+    },
+    {
+     "kind": "hall",
+     "area": 11.09
+    },
+    {
+     "kind": "living",
+     "area": 30.88
+    },
+    {
+     "kind": "terrace",
+     "area": 4.96
+    },
+    {
+     "kind": "wc",
+     "area": 3.3
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 6,
+   "number": "604/B",
+   "bedrooms": 1,
+   "area": 54.0,
+   "terrace": 7.72,
+   "planArea": 46.27,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 5.41
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.36
+    },
+    {
+     "kind": "hall",
+     "area": 3.68
+    },
+    {
+     "kind": "living",
+     "area": 25.82
+    },
+    {
+     "kind": "terrace",
+     "area": 7.72
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 6,
+   "number": "605/A",
+   "bedrooms": 1,
+   "area": 51.36,
+   "terrace": 7.33,
+   "planArea": 44.03,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.32
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.17
+    },
+    {
+     "kind": "hall",
+     "area": 4.7
+    },
+    {
+     "kind": "living",
+     "area": 22.84
+    },
+    {
+     "kind": "terrace",
+     "area": 7.33
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 6,
+   "number": "605/B",
+   "bedrooms": 0,
+   "area": 32.43,
+   "terrace": 3.56,
+   "planArea": 28.88,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.57
+    },
+    {
+     "kind": "hall",
+     "area": 2.05
+    },
+    {
+     "kind": "living",
+     "area": 22.26
+    },
+    {
+     "kind": "terrace",
+     "area": 3.56
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 7,
+   "number": "701",
+   "bedrooms": 3,
+   "area": 108.05,
+   "terrace": 11.9,
+   "planArea": 96.15,
+   "rooms": [
+    {
+     "kind": "?",
+     "area": 1.56
+    },
+    {
+     "kind": "bath",
+     "area": 4.66
+    },
+    {
+     "kind": "bath",
+     "area": 4.58
+    },
+    {
+     "kind": "bedroom",
+     "area": 15.07
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.57
+    },
+    {
+     "kind": "bedroom",
+     "area": 9.08
+    },
+    {
+     "kind": "hall",
+     "area": 13.87
+    },
+    {
+     "kind": "living",
+     "area": 33.96
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    },
+    {
+     "kind": "terrace",
+     "area": 4.08
+    },
+    {
+     "kind": "wc",
+     "area": 1.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 7,
+   "number": "702/A",
+   "bedrooms": 1,
+   "area": 47.21,
+   "terrace": 3.8,
+   "planArea": 43.41,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.03
+    },
+    {
+     "kind": "hall",
+     "area": 3.98
+    },
+    {
+     "kind": "living",
+     "area": 23.07
+    },
+    {
+     "kind": "terrace",
+     "area": 3.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 7,
+   "number": "702/B",
+   "bedrooms": 0,
+   "area": 40.81,
+   "terrace": 3.79,
+   "planArea": 37.02,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "hall",
+     "area": 1.95
+    },
+    {
+     "kind": "living",
+     "area": 30.74
+    },
+    {
+     "kind": "terrace",
+     "area": 3.79
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 7,
+   "number": "703",
+   "bedrooms": 1,
+   "area": 51.8,
+   "terrace": 7.44,
+   "planArea": 44.37,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.77
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.06
+    },
+    {
+     "kind": "hall",
+     "area": 2.29
+    },
+    {
+     "kind": "living",
+     "area": 25.25
+    },
+    {
+     "kind": "terrace",
+     "area": 7.44
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 7,
+   "number": "704/A",
+   "bedrooms": 2,
+   "area": 78.72,
+   "terrace": 4.96,
+   "planArea": 73.77,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 3.39
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.83
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.28
+    },
+    {
+     "kind": "hall",
+     "area": 11.09
+    },
+    {
+     "kind": "living",
+     "area": 30.88
+    },
+    {
+     "kind": "terrace",
+     "area": 4.96
+    },
+    {
+     "kind": "wc",
+     "area": 3.3
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 7,
+   "number": "704/B",
+   "bedrooms": 1,
+   "area": 54.0,
+   "terrace": 7.72,
+   "planArea": 46.27,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 5.41
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.36
+    },
+    {
+     "kind": "hall",
+     "area": 3.68
+    },
+    {
+     "kind": "living",
+     "area": 25.82
+    },
+    {
+     "kind": "terrace",
+     "area": 7.72
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 7,
+   "number": "705/A",
+   "bedrooms": 1,
+   "area": 51.36,
+   "terrace": 7.33,
+   "planArea": 44.03,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.32
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.17
+    },
+    {
+     "kind": "hall",
+     "area": 4.7
+    },
+    {
+     "kind": "living",
+     "area": 22.84
+    },
+    {
+     "kind": "terrace",
+     "area": 7.33
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 7,
+   "number": "705/B",
+   "bedrooms": 0,
+   "area": 32.43,
+   "terrace": 3.56,
+   "planArea": 28.88,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.57
+    },
+    {
+     "kind": "hall",
+     "area": 2.05
+    },
+    {
+     "kind": "living",
+     "area": 22.26
+    },
+    {
+     "kind": "terrace",
+     "area": 3.56
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 8,
+   "number": "801",
+   "bedrooms": 3,
+   "area": 108.05,
+   "terrace": 11.9,
+   "planArea": 96.15,
+   "rooms": [
+    {
+     "kind": "?",
+     "area": 1.56
+    },
+    {
+     "kind": "bath",
+     "area": 4.66
+    },
+    {
+     "kind": "bath",
+     "area": 4.58
+    },
+    {
+     "kind": "bedroom",
+     "area": 15.07
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.57
+    },
+    {
+     "kind": "bedroom",
+     "area": 9.08
+    },
+    {
+     "kind": "hall",
+     "area": 13.87
+    },
+    {
+     "kind": "living",
+     "area": 33.96
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    },
+    {
+     "kind": "terrace",
+     "area": 4.08
+    },
+    {
+     "kind": "wc",
+     "area": 1.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 8,
+   "number": "802/A",
+   "bedrooms": 1,
+   "area": 47.21,
+   "terrace": 3.8,
+   "planArea": 43.41,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.03
+    },
+    {
+     "kind": "hall",
+     "area": 3.98
+    },
+    {
+     "kind": "living",
+     "area": 23.07
+    },
+    {
+     "kind": "terrace",
+     "area": 3.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 8,
+   "number": "802/B",
+   "bedrooms": 0,
+   "area": 40.81,
+   "terrace": 3.79,
+   "planArea": 37.02,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "hall",
+     "area": 1.95
+    },
+    {
+     "kind": "living",
+     "area": 30.74
+    },
+    {
+     "kind": "terrace",
+     "area": 3.79
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 8,
+   "number": "803",
+   "bedrooms": 1,
+   "area": 51.8,
+   "terrace": 7.44,
+   "planArea": 44.37,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.77
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.06
+    },
+    {
+     "kind": "hall",
+     "area": 2.29
+    },
+    {
+     "kind": "living",
+     "area": 25.25
+    },
+    {
+     "kind": "terrace",
+     "area": 7.44
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 8,
+   "number": "804/A",
+   "bedrooms": 2,
+   "area": 78.72,
+   "terrace": 4.96,
+   "planArea": 73.77,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 3.39
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.83
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.28
+    },
+    {
+     "kind": "hall",
+     "area": 11.09
+    },
+    {
+     "kind": "living",
+     "area": 30.88
+    },
+    {
+     "kind": "terrace",
+     "area": 4.96
+    },
+    {
+     "kind": "wc",
+     "area": 3.3
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 8,
+   "number": "804/B",
+   "bedrooms": 1,
+   "area": 54.0,
+   "terrace": 7.72,
+   "planArea": 46.27,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 5.41
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.36
+    },
+    {
+     "kind": "hall",
+     "area": 3.68
+    },
+    {
+     "kind": "living",
+     "area": 25.82
+    },
+    {
+     "kind": "terrace",
+     "area": 7.72
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 8,
+   "number": "805/A",
+   "bedrooms": 1,
+   "area": 51.36,
+   "terrace": 7.33,
+   "planArea": 44.03,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.32
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.17
+    },
+    {
+     "kind": "hall",
+     "area": 4.7
+    },
+    {
+     "kind": "living",
+     "area": 22.84
+    },
+    {
+     "kind": "terrace",
+     "area": 7.33
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 8,
+   "number": "805/B",
+   "bedrooms": 0,
+   "area": 32.43,
+   "terrace": 3.56,
+   "planArea": 28.88,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.57
+    },
+    {
+     "kind": "hall",
+     "area": 2.05
+    },
+    {
+     "kind": "living",
+     "area": 22.26
+    },
+    {
+     "kind": "terrace",
+     "area": 3.56
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 9,
+   "number": "901",
+   "bedrooms": 3,
+   "area": 108.05,
+   "terrace": 11.9,
+   "planArea": 96.15,
+   "rooms": [
+    {
+     "kind": "?",
+     "area": 1.56
+    },
+    {
+     "kind": "bath",
+     "area": 4.66
+    },
+    {
+     "kind": "bath",
+     "area": 4.58
+    },
+    {
+     "kind": "bedroom",
+     "area": 15.07
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.57
+    },
+    {
+     "kind": "bedroom",
+     "area": 9.08
+    },
+    {
+     "kind": "hall",
+     "area": 13.87
+    },
+    {
+     "kind": "living",
+     "area": 33.96
+    },
+    {
+     "kind": "terrace",
+     "area": 7.82
+    },
+    {
+     "kind": "terrace",
+     "area": 4.08
+    },
+    {
+     "kind": "wc",
+     "area": 1.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 9,
+   "number": "902/A",
+   "bedrooms": 1,
+   "area": 47.21,
+   "terrace": 3.8,
+   "planArea": 43.41,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.03
+    },
+    {
+     "kind": "hall",
+     "area": 3.98
+    },
+    {
+     "kind": "living",
+     "area": 23.07
+    },
+    {
+     "kind": "terrace",
+     "area": 3.8
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 9,
+   "number": "902/B",
+   "bedrooms": 0,
+   "area": 40.81,
+   "terrace": 3.79,
+   "planArea": 37.02,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.33
+    },
+    {
+     "kind": "hall",
+     "area": 1.95
+    },
+    {
+     "kind": "living",
+     "area": 30.74
+    },
+    {
+     "kind": "terrace",
+     "area": 3.79
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 9,
+   "number": "903",
+   "bedrooms": 1,
+   "area": 51.8,
+   "terrace": 7.44,
+   "planArea": 44.37,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.77
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.06
+    },
+    {
+     "kind": "hall",
+     "area": 2.29
+    },
+    {
+     "kind": "living",
+     "area": 25.25
+    },
+    {
+     "kind": "terrace",
+     "area": 7.44
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 9,
+   "number": "904/A",
+   "bedrooms": 2,
+   "area": 78.72,
+   "terrace": 4.96,
+   "planArea": 73.77,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 3.39
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.83
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.28
+    },
+    {
+     "kind": "hall",
+     "area": 11.09
+    },
+    {
+     "kind": "living",
+     "area": 30.88
+    },
+    {
+     "kind": "terrace",
+     "area": 4.96
+    },
+    {
+     "kind": "wc",
+     "area": 3.3
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 9,
+   "number": "904/B",
+   "bedrooms": 1,
+   "area": 54.0,
+   "terrace": 7.72,
+   "planArea": 46.27,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 5.41
+    },
+    {
+     "kind": "bedroom",
+     "area": 11.36
+    },
+    {
+     "kind": "hall",
+     "area": 3.68
+    },
+    {
+     "kind": "living",
+     "area": 25.82
+    },
+    {
+     "kind": "terrace",
+     "area": 7.72
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 9,
+   "number": "905/A",
+   "bedrooms": 1,
+   "area": 51.36,
+   "terrace": 7.33,
+   "planArea": 44.03,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.32
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.17
+    },
+    {
+     "kind": "hall",
+     "area": 4.7
+    },
+    {
+     "kind": "living",
+     "area": 22.84
+    },
+    {
+     "kind": "terrace",
+     "area": 7.33
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 9,
+   "number": "905/B",
+   "bedrooms": 0,
+   "area": 32.43,
+   "terrace": 3.56,
+   "planArea": 28.88,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.57
+    },
+    {
+     "kind": "hall",
+     "area": 2.05
+    },
+    {
+     "kind": "living",
+     "area": 22.26
+    },
+    {
+     "kind": "terrace",
+     "area": 3.56
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 10,
+   "number": "1001",
+   "bedrooms": 3,
+   "area": 218.43,
+   "terrace": 11.84,
+   "planArea": 147.42,
+   "rooms": [
+    {
+     "kind": "?",
+     "area": 5.38
+    },
+    {
+     "kind": "?",
+     "area": 2.29
+    },
+    {
+     "kind": "bath",
+     "area": 13.07
+    },
+    {
+     "kind": "bath",
+     "area": 5.15
+    },
+    {
+     "kind": "bath",
+     "area": 4.51
+    },
+    {
+     "kind": "bedroom",
+     "area": 17.21
+    },
+    {
+     "kind": "bedroom",
+     "area": 14.86
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.78
+    },
+    {
+     "kind": "hall",
+     "area": 15.05
+    },
+    {
+     "kind": "living",
+     "area": 50.47
+    },
+    {
+     "kind": "terrace",
+     "area": 11.84
+    },
+    {
+     "kind": "wc",
+     "area": 3.64
+    },
+    {
+     "kind": "wc",
+     "area": 3.01
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 10,
+   "number": "1002",
+   "bedrooms": 3,
+   "area": 166.46,
+   "terrace": 29.35,
+   "planArea": 122.96,
+   "rooms": [
+    {
+     "kind": "?",
+     "area": 3.13
+    },
+    {
+     "kind": "bath",
+     "area": 5.76
+    },
+    {
+     "kind": "bath",
+     "area": 4.9
+    },
+    {
+     "kind": "bath",
+     "area": 4.23
+    },
+    {
+     "kind": "bedroom",
+     "area": 14.05
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.43
+    },
+    {
+     "kind": "bedroom",
+     "area": 10.41
+    },
+    {
+     "kind": "hall",
+     "area": 10.54
+    },
+    {
+     "kind": "hall",
+     "area": 4.0
+    },
+    {
+     "kind": "living",
+     "area": 53.51
+    },
+    {
+     "kind": "terrace",
+     "area": 29.35
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 10,
+   "number": "1003",
+   "bedrooms": 3,
+   "area": 131.6,
+   "terrace": 27.58,
+   "planArea": 104.02,
+   "rooms": [
+    {
+     "kind": "?",
+     "area": 2.04
+    },
+    {
+     "kind": "bath",
+     "area": 5.78
+    },
+    {
+     "kind": "bath",
+     "area": 4.88
+    },
+    {
+     "kind": "bedroom",
+     "area": 14.11
+    },
+    {
+     "kind": "bedroom",
+     "area": 13.48
+    },
+    {
+     "kind": "bedroom",
+     "area": 8.99
+    },
+    {
+     "kind": "hall",
+     "area": 8.52
+    },
+    {
+     "kind": "hall",
+     "area": 6.08
+    },
+    {
+     "kind": "living",
+     "area": 40.14
+    },
+    {
+     "kind": "terrace",
+     "area": 27.58
+    }
+   ]
+  },
+  {
+   "wing": "B",
+   "floor": 10,
+   "number": "1004",
+   "bedrooms": 2,
+   "area": 72.64,
+   "terrace": 4.21,
+   "planArea": 68.44,
+   "rooms": [
+    {
+     "kind": "bath",
+     "area": 4.61
+    },
+    {
+     "kind": "bedroom",
+     "area": 13.2
+    },
+    {
+     "kind": "bedroom",
+     "area": 12.12
+    },
+    {
+     "kind": "hall",
+     "area": 6.14
+    },
+    {
+     "kind": "living",
+     "area": 30.48
+    },
+    {
+     "kind": "terrace",
+     "area": 4.21
+    },
+    {
+     "kind": "wc",
+     "area": 1.89
+    }
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "wing": "A",
+   "number": "01",
+   "area": 199.88
+  },
+  {
+   "wing": "A",
+   "number": "02",
+   "area": 126.06
+  },
+  {
+   "wing": "A",
+   "number": "03",
+   "area": 102.32
+  },
+  {
+   "wing": "B",
+   "number": "01",
+   "area": 241.42
+  },
+  {
+   "wing": "B",
+   "number": "02",
+   "area": 234.84
+  },
+  {
+   "wing": "B",
+   "number": "03",
+   "area": 114.47
+  }
+ ]
+}
