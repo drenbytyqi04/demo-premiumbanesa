@@ -127,7 +127,7 @@ async function main() {
   await crop(FRONT_IMG, 'fasada.jpg')
 
   const complex = {
-    name: 'Rezidenca Aurora',
+    name: 'Premium Rezidenc',
     tagline: 'Jetesë premium pranë detit',
     location: 'Bar, Mal i Zi',
     aerial: { image: `images/projekti/${heroImage}`, width: HERO_W, height: r(HERO.height * HERO_K) },

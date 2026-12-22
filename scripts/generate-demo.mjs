@@ -204,7 +204,7 @@ function mulberry32(seed) {
 function generateData() {
   const rand = mulberry32(20260930)
   const complex = {
-    name: 'Rezidenca Aurora',
+    name: 'Premium Rezidenc',
     tagline: 'Jetesë premium në zemër të qytetit',
     location: 'Prishtinë, Kosovë',
     aerial: { image: 'images/aerial.jpg', ...AERIAL },

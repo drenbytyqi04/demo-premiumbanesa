@@ -1,4 +1,4 @@
-# Rezidenca Aurora – interactive apartment sales website
+# Premium Rezidenc – interactive apartment sales website
 
 Buyers pick a wing on the aerial render, then an apartment on the facade, then explore an
 illustrative 360° tour and send an inquiry. Staff manage apartment data and facade polygons in a

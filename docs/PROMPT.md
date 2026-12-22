@@ -1,4 +1,4 @@
-# Prompt – Rezidenca Aurora (interactive apartment sales website)
+# Prompt – Premium Rezidenc (interactive apartment sales website)
 
 Build a premium, interactive sales website for a residential building, where buyers pick a
 wing on an aerial photo, then an apartment on the facade, then take a 360° virtual tour.

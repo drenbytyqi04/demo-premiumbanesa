@@ -55,7 +55,7 @@ export default function Model3D() {
           {ready &&
             createElement('model-viewer', {
               src: asset('models/ndertesa.glb'),
-              alt: 'Model 3D ilustrues i Rezidencës Aurora: dy lamela me dhjetë kate',
+              alt: 'Model 3D ilustrues i Premium Rezidenc: dy lamela me dhjetë kate',
               'camera-controls': true,
               'auto-rotate': reduce ? undefined : true,
               'auto-rotate-delay': 1500,

@@ -1,4 +1,4 @@
-# Rezidenca Aurora – implementation checklist
+# Premium Rezidenc – implementation checklist
 
 Tracks the master prompt (palette + phases 1–8). ✅ done and verified · ⏳ open / depends on others.
 
