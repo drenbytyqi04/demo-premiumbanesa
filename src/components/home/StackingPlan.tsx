@@ -20,7 +20,7 @@ export default function StackingPlan() {
   const [focus, setFocus] = useState<Apartment | null>(null)
 
   return (
-    <section className="bg-stone-100 py-24 sm:py-36" aria-labelledby="stacking-title">
+    <section id="banesat" className="bg-stone-100 py-24 sm:py-36" aria-labelledby="stacking-title">
       <div className="mx-auto max-w-[1400px] px-5 sm:px-8">
         <div className="grid gap-6 md:grid-cols-12 md:items-end">
           <RevealHeading id="stacking-title" className="font-display text-[2.6rem] leading-[1.02] text-navy-950 sm:text-6xl md:col-span-6">{"Çdo banesë, kat pas kati"}</RevealHeading>

@@ -13,6 +13,7 @@ import ProjectGallery from '../components/home/ProjectGallery'
 import StackingPlan from '../components/home/StackingPlan'
 import TourBand from '../components/home/TourBand'
 import UnitTypes from '../components/home/UnitTypes'
+import WalkIn from '../components/home/WalkIn'
 
 // the form (React Hook Form + validation) loads separately; the placeholder keeps #kontakt scrollable
 const ContactSection = lazy(() => import('../components/home/ContactSection'))
@@ -32,6 +33,7 @@ export default function ComplexPage() {
     <>
       <HeroSitePlan />
       <ProjectFacts />
+      <WalkIn />
       <Architecture />
       <Model3D />
       <ProjectGallery />

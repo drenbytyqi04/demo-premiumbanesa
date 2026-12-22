@@ -237,3 +237,24 @@ html.lenis body {
 .lenis.lenis-stopped {
   overflow: clip;
 }
+
+/* Walk-in ride (src/components/home/WalkIn.tsx) */
+.walkin-tag { opacity: 0; transition: opacity .45s; }
+.walkin-tag span { transform: translateY(8px) scale(.92); transition: transform .5s cubic-bezier(.2,.9,.25,1.25); }
+.walkin-tag i { height: 0; transition: height .45s .1s cubic-bezier(.2,.8,.2,1); }
+.walkin-tag b { transform: scale(0); transition: transform .35s .3s; }
+.walkin-tag.is-on { opacity: 1; }
+.walkin-tag.is-on span { transform: none; }
+.walkin-tag.is-on i { height: 44px; }
+.walkin-tag.is-on b { transform: none; }
+.walkin-roll { animation: walkin-roll .45s cubic-bezier(.2,.8,.2,1); }
+@keyframes walkin-roll { from { opacity: 0; transform: translateY(60%); } }
+.walkin-fin > * { opacity: 0; filter: blur(10px); transform: translateY(26px); transition: opacity .7s, filter .7s, transform .7s cubic-bezier(.2,.8,.2,1); pointer-events: none; }
+.walkin-fin.is-on > * { opacity: 1; filter: none; transform: none; pointer-events: auto; }
+.walkin-fin.is-on > :nth-child(2) { transition-delay: .08s; }
+.walkin-fin.is-on > :nth-child(3) { transition-delay: .16s; }
+.walkin-fin.is-on > :nth-child(4) { transition-delay: .24s; }
+@media (prefers-reduced-motion: reduce) {
+  .walkin-tag, .walkin-tag *, .walkin-fin > * { transition: none !important; }
+  .walkin-roll { animation: none; }
+}
