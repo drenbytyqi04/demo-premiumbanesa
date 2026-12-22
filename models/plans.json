@@ -1,0 +1,18 @@
+{
+  "_note": "Building outlines traced from the architect's floor plans (Planimetritë, PDF A4, scale ~1:300), read at 110 dpi. Coordinates are pixels on that sheet; metresPerPixel converts them. Heights are not on the plans and are assumed (see heights).",
+  "metresPerPixel": 0.06927,
+  "origin": [600, 640],
+  "heights": { "ground": 4.5, "floor": 3.1, "_note": "assumed, not from the plans" },
+  "ground": [[178, 495], [668, 495], [668, 335], [750, 250], [925, 252], [912, 765], [178, 765]],
+  "typical": {
+    "floors": 9,
+    "parts": {
+      "lamela_a": [[180, 520], [585, 520], [585, 765], [180, 765]],
+      "lamela_b": [[737, 242], [1017, 242], [888, 763], [642, 707]]
+    }
+  },
+  "top": {
+    "floor": 10,
+    "outline": [[180, 520], [683, 520], [683, 288], [730, 245], [920, 245], [918, 662], [905, 662], [882, 763], [180, 763]]
+  }
+}
