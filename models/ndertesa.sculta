@@ -1,0 +1,89 @@
+# Rezidenca Aurora – illustrative massing model (Sculta-Pipe, metres, Z-up).
+# Approximated from the project renders: two wings (Lamela A, Lamela B) with 9 floors each,
+# a top floor that bridges the slot between them, a ground floor with shops, terracotta
+# balcony bands on every floor and green roofs. Not a technical drawing.
+# Build: npm run model:build  ->  public/models/ndertesa.glb + preview
+
+gf = 4.5          # ground floor (shops)
+fh = 3.1          # residential floor height
+n = 10            # residential floors (floor 10 = bridge)
+top = gf + n * fh
+
+# wing footprints: centre (x, y) and size (w along the street, d depth)
+ax = -14.0
+ay = 0.0
+aw = 22.0
+ad = 16.0
+bx = 15.5
+by = 4.0
+bw = 27.0
+bd = 17.0
+# the slot between the wings, closed only on the top floor
+gx0 = ax + aw / 2
+gx1 = bx - bw / 2
+gw = gx1 - gx0
+
+# ---------------------------------------------------------------- site
+terreni = box(90, 64, 0.2, at=(1, 2, -0.1))
+  | mat("site_paving", color=(0.80, 0.79, 0.76), roughness=0.9)
+gjelberim = box(26, 14, 0.25, at=(-14, 21, 0)) | add(box(22, 12, 0.25, at=(28, -18, 0)))
+  | mat("lawn", color=(0.33, 0.52, 0.22), roughness=0.95)
+
+# ---------------------------------------------------------------- ground floor with shops
+_pa = box(aw + 1.2, ad + 1.2, gf, at=(ax, ay, gf / 2))
+_pb = box(bw + 1.2, bd + 1.2, gf, at=(bx, by, gf / 2))
+_pc = box(gw + 0.4, 10, gf, at=((gx0 + gx1) / 2, 2.5, gf / 2))
+podiumi = union([_pa, _pb, _pc])
+  | mat("terracotta_dark", color=(0.62, 0.30, 0.20), roughness=0.8)
+vitrinat = union([box(aw + 1.3, ad + 1.3, 2.9, at=(ax, ay, 1.75)), box(bw + 1.3, bd + 1.3, 2.9, at=(bx, by, 1.75))])
+  | mat("shop_glass", color=(0.10, 0.13, 0.17), metallic=0.3, roughness=0.15)
+
+# ---------------------------------------------------------------- residential wings
+def wing(cx, cy, w, d) = box(w - 0.6, d - 0.6, n * fh, at=(cx, cy, gf + n * fh / 2))
+lamela_a = wing(ax, ay, aw, ad)
+  | mat("terracotta_wall", color=(0.83, 0.52, 0.37), roughness=0.75)
+lamela_b = wing(bx, by, bw, bd)
+  | mat("terracotta_wall", color=(0.83, 0.52, 0.37), roughness=0.75)
+# floor 10 spans the slot like a bridge
+ura = box(gw + 1.0, 9.0, fh, at=((gx0 + gx1) / 2, 3.0, top - fh / 2))
+  | mat("terracotta_wall", color=(0.83, 0.52, 0.37), roughness=0.75)
+
+# balcony bands: a projecting slab at every floor line and at the roof
+_band_a = box(aw + 0.6, ad + 0.6, 0.38) | mat("terracotta_band", color=(0.66, 0.29, 0.21), roughness=0.7)
+_band_b = box(bw + 0.6, bd + 0.6, 0.38) | mat("terracotta_band", color=(0.66, 0.29, 0.21), roughness=0.7)
+brezat_a = inst(_band_a, at=[(ax, ay, gf + i * fh + 0.19) for i in range(n + 1)], name="brezat_a")
+brezat_b = inst(_band_b, at=[(bx, by, gf + i * fh + 0.19) for i in range(n + 1)], name="brezat_b")
+brezat_ura = box(gw + 1.6, 9.6, 0.38, at=((gx0 + gx1) / 2, 3.0, top - fh + 0.19))
+  | add(box(gw + 1.6, 9.6, 0.38, at=((gx0 + gx1) / 2, 3.0, top + 0.19)))
+  | mat("terracotta_band", color=(0.66, 0.29, 0.21), roughness=0.7)
+
+# windows: dark glass set into each facade, one row per floor
+_win_x = box(1.5, 0.14, 1.75) | mat("glass", color=(0.12, 0.16, 0.21), metallic=0.4, roughness=0.12)   # faces looking along y
+_win_y = box(0.14, 1.5, 1.75) | mat("glass", color=(0.12, 0.16, 0.21), metallic=0.4, roughness=0.12)   # faces looking along x
+def zrow(i) = gf + i * fh + 1.45
+def xs(cx, w) = [cx - w / 2 + 2.0 + k * 3.3 for k in range((w - 3.0) // 3.3 + 1)]
+def ys(cy, d) = [cy - d / 2 + 2.0 + k * 3.3 for k in range((d - 3.0) // 3.3 + 1)]
+# one window row per facade (a list of meshes is their union), instanced on every floor
+_row_a_s = [_win_x | move(x, ay - ad / 2 + 0.3, 0) for x in xs(ax, aw)]
+_row_a_n = [_win_x | move(x, ay + ad / 2 - 0.3, 0) for x in xs(ax, aw)]
+_row_a_w = [_win_y | move(ax - aw / 2 + 0.3, y, 0) for y in ys(ay, ad)]
+_row_a_e = [_win_y | move(ax + aw / 2 - 0.3, y, 0) for y in ys(ay, ad)]
+_row_b_s = [_win_x | move(x, by - bd / 2 + 0.3, 0) for x in xs(bx, bw)]
+_row_b_n = [_win_x | move(x, by + bd / 2 - 0.3, 0) for x in xs(bx, bw)]
+_row_b_w = [_win_y | move(bx - bw / 2 + 0.3, y, 0) for y in ys(by, bd)]
+_row_b_e = [_win_y | move(bx + bw / 2 - 0.3, y, 0) for y in ys(by, bd)]
+_floors = [(0, 0, zrow(i)) for i in range(n)]
+dritaret_a_jug = inst(union(_row_a_s), at=_floors, name="dritaret_a_jug")
+dritaret_a_veri = inst(union(_row_a_n), at=_floors, name="dritaret_a_veri")
+dritaret_a_perendim = inst(union(_row_a_w), at=_floors, name="dritaret_a_perendim")
+dritaret_a_lindje = inst(union(_row_a_e), at=_floors, name="dritaret_a_lindje")
+dritaret_b_jug = inst(union(_row_b_s), at=_floors, name="dritaret_b_jug")
+dritaret_b_veri = inst(union(_row_b_n), at=_floors, name="dritaret_b_veri")
+dritaret_b_perendim = inst(union(_row_b_w), at=_floors, name="dritaret_b_perendim")
+dritaret_b_lindje = inst(union(_row_b_e), at=_floors, name="dritaret_b_lindje")
+
+# ---------------------------------------------------------------- green roofs
+kulmi = union([box(aw - 0.8, ad - 0.8, 0.3, at=(ax, ay, top + 0.53)), box(bw - 0.8, bd - 0.8, 0.3, at=(bx, by, top + 0.53)), box(gw + 1.0, 8.2, 0.3, at=((gx0 + gx1) / 2, 3.0, top + 0.53))])
+  | mat("green_roof", color=(0.38, 0.58, 0.24), roughness=0.95)
+dritaret_kulmit = box(5.5, 2.2, 0.6, at=(ax - 3, ay + 2, top + 0.9)) | add(box(5.5, 2.2, 0.6, at=(bx + 2, by - 1, top + 0.9)))
+  | mat("skylight", color=(0.93, 0.93, 0.92), roughness=0.4)

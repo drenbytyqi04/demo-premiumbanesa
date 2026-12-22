@@ -4,6 +4,7 @@ import { scrollToTarget } from '../lib/smoothScroll'
 import Architecture from '../components/home/Architecture'
 import ConstructionProgress from '../components/home/ConstructionProgress'
 import Faq from '../components/home/Faq'
+import Model3D from '../components/home/Model3D'
 import HeroSitePlan from '../components/home/HeroSitePlan'
 import LocationFeatures from '../components/home/LocationFeatures'
 import PaymentPlan from '../components/home/PaymentPlan'
@@ -32,6 +33,7 @@ export default function ComplexPage() {
       <HeroSitePlan />
       <ProjectFacts />
       <Architecture />
+      <Model3D />
       <ProjectGallery />
       <StackingPlan />
       <UnitTypes />
